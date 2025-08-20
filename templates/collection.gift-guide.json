@@ -1,0 +1,260 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "homepage_slideshow_4PTfhf": {
+      "type": "homepage-slideshow",
+      "blocks": {
+        "slide_TyRG64": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/0_-_BANNER_-_Smushed_Lip_P3_76a020b0-ae5c-4e16-a9fe-2d55f5916409.png",
+            "imageMobile": "shopify://shop_images/1_-_Smushed_Lip_P3_MOBILE_0593722d-cc04-4a92-9be0-1d64b0107bf8.png",
+            "enable_logo": false,
+            "position": "rightbottom",
+            "logocolor": "black",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "Welcome to the  FH Gift Suite",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left"
+          }
+        }
+      },
+      "block_order": [
+        "slide_TyRG64"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": false,
+        "change_slides_speed": 3,
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "667998ea-fe64-49e2-91c5-6bad9f40b806": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "f1293079-24f5-40e9-980b-ee391d6e4fee": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "a8268032-f8bb-478a-80b2-eca6d5669761": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_-_Essential_Lip_Duet_-_Red_1_Premier_P3.png",
+            "text": "Essential Lip Duet - Red 1 with Premier",
+            "image_url": "shopify://products/essential-lip-duet"
+          }
+        },
+        "19f11067-3862-4f74-98b5-b605148107a1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_-_Essential_Lip_Duet_-_Red_2_Velvet_P3.png",
+            "text": "Essential Lip Duet - Red 2 with Velvet",
+            "image_url": "shopify://products/essential-lip-duet-1"
+          }
+        }
+      },
+      "block_order": [
+        "a8268032-f8bb-478a-80b2-eca6d5669761",
+        "19f11067-3862-4f74-98b5-b605148107a1"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h0",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "31445d10-3215-4a3b-914b-ea8b39c060a4": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "image_9rx9y7": {
+          "type": "image",
+          "settings": {
+            "text": "",
+            "image_url": ""
+          }
+        },
+        "739d1635-353d-4a58-ab66-e8f88d68f980": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_-_Pochette_Luxe_v4_take_2_79deac07-f1dc-46d9-95c5-3d7be4defad4.png",
+            "text": "Pochette Luxe",
+            "image_url": "shopify://products/pochette-luxe"
+          }
+        },
+        "2a1300ad-8068-421a-99ca-6562978b21cd": {
+          "type": "image",
+          "settings": {
+            "text": "",
+            "image_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_9rx9y7",
+        "739d1635-353d-4a58-ab66-e8f88d68f980",
+        "2a1300ad-8068-421a-99ca-6562978b21cd"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "c75f3b7f-3eb4-430a-bcaa-d8bcfceb3028": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "40f933fb-6b38-496c-a49b-40e9af4dce6e": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "580ac16d-1ffc-4d3c-b9e9-456f32e16c7d": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pochette"
+          }
+        },
+        "ac4ae5c6-abd6-40ae-968f-f818568ff3a2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-compact"
+          }
+        },
+        "3f239d6f-8319-4115-bcb7-4fd23447b3e4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "smudge-and-contour-lip-pencil"
+          }
+        },
+        "4f163b9e-c982-4e49-b5ab-7ad2d2a48df9": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        }
+      },
+      "block_order": [
+        "580ac16d-1ffc-4d3c-b9e9-456f32e16c7d",
+        "ac4ae5c6-abd6-40ae-968f-f818568ff3a2",
+        "3f239d6f-8319-4115-bcb7-4fd23447b3e4",
+        "4f163b9e-c982-4e49-b5ab-7ad2d2a48df9"
+      ],
+      "settings": {
+        "dhdhd": "custom__4sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "homepage_slideshow_4PTfhf",
+    "667998ea-fe64-49e2-91c5-6bad9f40b806",
+    "f1293079-24f5-40e9-980b-ee391d6e4fee",
+    "31445d10-3215-4a3b-914b-ea8b39c060a4",
+    "c75f3b7f-3eb4-430a-bcaa-d8bcfceb3028",
+    "40f933fb-6b38-496c-a49b-40e9af4dce6e"
+  ]
+}

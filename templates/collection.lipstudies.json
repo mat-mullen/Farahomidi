@@ -1,0 +1,1106 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1652fff4-3900-4c35-8cd2-ec721b44196d": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0739.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        },
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0729.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        },
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0728.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        },
+        "c543517d-2b11-45eb-ab56-5efdfef8ff71": {
+          "type": "space",
+          "settings": {}
+        },
+        "a4c3d0af-9f8a-49e2-bb55-fed6679881c8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0704.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        },
+        "36a5a041-a4a6-4a31-ac00-6f946c32dfa5": {
+          "type": "space",
+          "settings": {}
+        },
+        "bf070bd8-4a10-4a03-b9f9-bf61a317e79d": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0",
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b",
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-1",
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-2",
+        "c543517d-2b11-45eb-ab56-5efdfef8ff71",
+        "a4c3d0af-9f8a-49e2-bb55-fed6679881c8",
+        "36a5a041-a4a6-4a31-ac00-6f946c32dfa5",
+        "bf070bd8-4a10-4a03-b9f9-bf61a317e79d"
+      ],
+      "settings": {
+        "title": "Red 1",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "068980d5-9c97-4498-a9b2-d81d11c57006": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0733.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599969960"
+          }
+        },
+        "cc5b6abd-ae81-4cb1-bfcd-8a766b65e579": {
+          "type": "space",
+          "settings": {}
+        },
+        "570a1d87-44dd-40cd-b42b-7b250baffa66": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0735.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599969960"
+          }
+        },
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-2": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "ce321c73-5369-43f5-ae21-86b394f877b9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0736.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599969960"
+          }
+        },
+        "aacb15a2-f8d5-41ef-bfbc-a8cce230f84a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0738.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599969960"
+          }
+        },
+        "9dac103e-f217-4644-a149-3cc8889c6ef4": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-0",
+        "cc5b6abd-ae81-4cb1-bfcd-8a766b65e579",
+        "570a1d87-44dd-40cd-b42b-7b250baffa66",
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-1",
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-2",
+        "ce321c73-5369-43f5-ae21-86b394f877b9",
+        "aacb15a2-f8d5-41ef-bfbc-a8cce230f84a",
+        "9dac103e-f217-4644-a149-3cc8889c6ef4"
+      ],
+      "settings": {
+        "title": "Nude 1",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "4c2e8f6e-351b-4548-ba22-b181a54884d2": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "aa451fda-2568-4012-94b6-99f11d445542": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_9_56_41_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599937192"
+          }
+        },
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_10_24_05_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599937192"
+          }
+        },
+        "9c7a732a-aed8-4472-a8ed-3d6bf98ae99f": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_10_44_15_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599937192"
+          }
+        },
+        "cd1ca443-9c62-4944-9e28-ea014d11f6b7": {
+          "type": "space",
+          "settings": {}
+        },
+        "8b3808d5-6c8f-4f97-96c5-f1201e330c1f": {
+          "type": "space",
+          "settings": {}
+        },
+        "c5e5d0b2-6bf0-4187-bd77-e8a622b25740": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_11_29_45_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599937192"
+          }
+        }
+      },
+      "block_order": [
+        "aa451fda-2568-4012-94b6-99f11d445542",
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-0",
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-1",
+        "9c7a732a-aed8-4472-a8ed-3d6bf98ae99f",
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-2",
+        "cd1ca443-9c62-4944-9e28-ea014d11f6b7",
+        "8b3808d5-6c8f-4f97-96c5-f1201e330c1f",
+        "c5e5d0b2-6bf0-4187-bd77-e8a622b25740"
+      ],
+      "settings": {
+        "title": "Red 2",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "3caede6e-2d97-4bf3-b488-1b00ce7eb0d0": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0281.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872600002728"
+          }
+        },
+        "c03461d0-b13b-4b77-889b-402285f8cc77": {
+          "type": "space",
+          "settings": {}
+        },
+        "a3dcc03f-056e-4968-86f5-6bb9681e99cb": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0715_68017e41-0800-4a6e-9cc0-8760a1b1b738.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872600002728"
+          }
+        },
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0716_f987aa0d-c3be-44a9-9b0a-cf8d7bf6c897.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872600002728"
+          }
+        },
+        "1486336f-1b2a-4ad6-9a3a-6b13590f61fd": {
+          "type": "space",
+          "settings": {}
+        },
+        "e0c7e8dc-9aa5-4cc9-84c4-dfb1ce9fc851": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0726.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872600002728"
+          }
+        },
+        "e3c306e3-5f1e-424c-b4c9-feb6fcaed79e": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-0",
+        "c03461d0-b13b-4b77-889b-402285f8cc77",
+        "a3dcc03f-056e-4968-86f5-6bb9681e99cb",
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-1",
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-2",
+        "1486336f-1b2a-4ad6-9a3a-6b13590f61fd",
+        "e0c7e8dc-9aa5-4cc9-84c4-dfb1ce9fc851",
+        "e3c306e3-5f1e-424c-b4c9-feb6fcaed79e"
+      ],
+      "settings": {
+        "title": "Nude 2",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "7fb532b6-df6e-44bf-88ed-ab3f4e248e95": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_7_53_05_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51098325647528"
+          }
+        },
+        "75049c4b-6e51-477b-aa43-965ca7509fd7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_8_02_44_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51098325647528"
+          }
+        },
+        "65c01261-167d-4ad5-bdd9-5003cf23e83a": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_10_05_26_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51098325647528"
+          }
+        },
+        "e7e3956f-cb0b-48b5-8e91-9ffc11918252": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_9_02_50_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51098325647528"
+          }
+        },
+        "4d164fd3-df05-448b-b6c5-28376da0c1a6": {
+          "type": "space",
+          "settings": {}
+        },
+        "2c48db73-dba3-4f8f-96d5-f519591ffc81": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-2",
+        "75049c4b-6e51-477b-aa43-965ca7509fd7",
+        "65c01261-167d-4ad5-bdd9-5003cf23e83a",
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-0",
+        "e7e3956f-cb0b-48b5-8e91-9ffc11918252",
+        "template--16152528781480__7fb532b6-df6e-44bf-88ed-ab3f4e248e95-167847012320baf073-1",
+        "4d164fd3-df05-448b-b6c5-28376da0c1a6",
+        "2c48db73-dba3-4f8f-96d5-f519591ffc81"
+      ],
+      "settings": {
+        "title": "Faun",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "73359871-fa25-4c60-9120-83f1e1813f40": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "c05b1796-9153-4404-8aed-25d0882d37b2": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0741.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108005032"
+          }
+        },
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0742.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108005032"
+          }
+        },
+        "394405ce-f123-43df-8e05-dffe44baa565": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0743.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108005032"
+          }
+        },
+        "696cd4ae-b640-46cf-9dd4-cb78aa3cdf69": {
+          "type": "space",
+          "settings": {}
+        },
+        "94306b3d-afc4-46d3-a3ae-7f6b7e277891": {
+          "type": "space",
+          "settings": {}
+        },
+        "2252d5f2-2762-45da-adc6-b5c41df44150": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0774.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108005032"
+          }
+        }
+      },
+      "block_order": [
+        "c05b1796-9153-4404-8aed-25d0882d37b2",
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-0",
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-1",
+        "394405ce-f123-43df-8e05-dffe44baa565",
+        "template--16152528781480__73359871-fa25-4c60-9120-83f1e1813f40-167847012320baf073-2",
+        "696cd4ae-b640-46cf-9dd4-cb78aa3cdf69",
+        "94306b3d-afc4-46d3-a3ae-7f6b7e277891",
+        "2252d5f2-2762-45da-adc6-b5c41df44150"
+      ],
+      "settings": {
+        "title": "Doux",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "6e8c0cba-e091-48be-a931-d52afc5e5f29": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0701_89b14787-70b5-43d1-8313-28f0175eae5c.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164181921960"
+          }
+        },
+        "f85cadb4-932d-45a8-a350-b9e659aaf18e": {
+          "type": "space",
+          "settings": {}
+        },
+        "98d92b97-9c54-465f-8885-1a32a4f448a1": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0713.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164181921960"
+          }
+        },
+        "b16d1a76-1e53-422c-891c-d61c883295c8": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0724.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164181921960"
+          }
+        },
+        "07027a49-6ae6-4d4f-9a9a-9293486d19e5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0775.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164181921960"
+          }
+        },
+        "d4202810-e94a-4164-a239-ca1efb8782a7": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-0",
+        "f85cadb4-932d-45a8-a350-b9e659aaf18e",
+        "98d92b97-9c54-465f-8885-1a32a4f448a1",
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-1",
+        "b16d1a76-1e53-422c-891c-d61c883295c8",
+        "template--16152528781480__6e8c0cba-e091-48be-a931-d52afc5e5f29-167847012320baf073-2",
+        "07027a49-6ae6-4d4f-9a9a-9293486d19e5",
+        "d4202810-e94a-4164-a239-ca1efb8782a7"
+      ],
+      "settings": {
+        "title": "Minky",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9f5a4cf4-3aed-4148-a7b2-d1d840579f3b": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "fbb569b3-7ed6-40f8-84e6-6fb722f79d14": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0750.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108037800"
+          }
+        },
+        "2cf323c1-894c-4f1d-8172-b81c52c6420c": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0752_4971c7b9-09c5-407e-a192-0e4cd4b8805b.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108037800"
+          }
+        },
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0753.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108037800"
+          }
+        },
+        "7c22c912-7265-4e03-b059-8efe0487880b": {
+          "type": "space",
+          "settings": {}
+        },
+        "2c2da617-daab-406a-8343-add06bb3f921": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0754.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873108037800"
+          }
+        },
+        "0e982d4c-8b52-4e3a-8997-398f3088a965": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "fbb569b3-7ed6-40f8-84e6-6fb722f79d14",
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-0",
+        "2cf323c1-894c-4f1d-8172-b81c52c6420c",
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-1",
+        "template--16152528781480__9f5a4cf4-3aed-4148-a7b2-d1d840579f3b-167847012320baf073-2",
+        "7c22c912-7265-4e03-b059-8efe0487880b",
+        "2c2da617-daab-406a-8343-add06bb3f921",
+        "0e982d4c-8b52-4e3a-8997-398f3088a965"
+      ],
+      "settings": {
+        "title": "Riche",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_PUrP3f": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_BB8wi4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_8_43_34_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51099024916648"
+          }
+        },
+        "column_ex4df9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_9_20_49_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51099024916648"
+          }
+        },
+        "space_YVEyLU": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_XaT68G": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_7_40_52_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51099024916648"
+          }
+        },
+        "space_Vnb6rd": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_k4DVbJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_08_2024_7_11_31_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=51099024916648"
+          }
+        },
+        "space_Ny6dUr": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_YgtgC9": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_BB8wi4",
+        "column_ex4df9",
+        "space_YVEyLU",
+        "column_XaT68G",
+        "space_Vnb6rd",
+        "column_k4DVbJ",
+        "space_Ny6dUr",
+        "space_YgtgC9"
+      ],
+      "settings": {
+        "title": "Demi",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "61c54e46-232d-4464-a17b-2d5467b64f0f": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "9ba3ce88-f0b2-45c0-9756-22ecca2dc2df": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0698.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107939496"
+          }
+        },
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0700.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107939496"
+          }
+        },
+        "cc520a55-b28c-41e2-adca-abeafa0f51c1": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0781.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107939496"
+          }
+        },
+        "62f14b14-1e23-4eb4-87d2-4db2a145bb2c": {
+          "type": "space",
+          "settings": {}
+        },
+        "9c812591-b160-4019-b417-abd870709c82": {
+          "type": "space",
+          "settings": {}
+        },
+        "e890c97c-2673-43b3-bc58-cd5784f01669": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0782.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107939496"
+          }
+        }
+      },
+      "block_order": [
+        "9ba3ce88-f0b2-45c0-9756-22ecca2dc2df",
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-0",
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-1",
+        "cc520a55-b28c-41e2-adca-abeafa0f51c1",
+        "template--16152528781480__61c54e46-232d-4464-a17b-2d5467b64f0f-167847012320baf073-2",
+        "62f14b14-1e23-4eb4-87d2-4db2a145bb2c",
+        "9c812591-b160-4019-b417-abd870709c82",
+        "e890c97c-2673-43b3-bc58-cd5784f01669"
+      ],
+      "settings": {
+        "title": "Premier",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "0e715283-50e1-48c0-b66f-31ea63a72d12": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_7_10_53_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164210266280"
+          }
+        },
+        "c6bb93df-1237-4075-93ce-87ef9a16795d": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_7_08_36_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164210266280"
+          }
+        },
+        "b55074f3-17e9-41e6-9e80-fb5e1af8c857": {
+          "type": "space",
+          "settings": {}
+        },
+        "79518a74-1eb4-4519-be03-e4f13870866b": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_7_21_55_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164210266280"
+          }
+        },
+        "59dc8859-e7c5-4056-aab9-9bbd1136f196": {
+          "type": "space",
+          "settings": {}
+        },
+        "32c59e47-47dc-493a-b16d-db8cb9f5cc05": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_7_44_50_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=43164210266280"
+          }
+        }
+      },
+      "block_order": [
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-1",
+        "c6bb93df-1237-4075-93ce-87ef9a16795d",
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-0",
+        "b55074f3-17e9-41e6-9e80-fb5e1af8c857",
+        "79518a74-1eb4-4519-be03-e4f13870866b",
+        "template--16152528781480__0e715283-50e1-48c0-b66f-31ea63a72d12-167847012320baf073-2",
+        "59dc8859-e7c5-4056-aab9-9bbd1136f196",
+        "32c59e47-47dc-493a-b16d-db8cb9f5cc05"
+      ],
+      "settings": {
+        "title": "Velvet",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_zanBcG": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_md7CVi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_7_53_36_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107972264"
+          }
+        },
+        "column_kEC8iV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_9_15_35_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107972264"
+          }
+        },
+        "space_gXXFDA": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_jHKKdN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_8_52_07_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107972264"
+          }
+        },
+        "space_AJUfDz": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_GjNwjC": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_JVqQbe": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Oct_14_2022_9_24_03_AM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/smudge-and-contour-lip-pencil?variant=42873107972264"
+          }
+        },
+        "space_fjYyVe": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_md7CVi",
+        "column_kEC8iV",
+        "space_gXXFDA",
+        "column_jHKKdN",
+        "space_AJUfDz",
+        "space_GjNwjC",
+        "column_JVqQbe",
+        "space_fjYyVe"
+      ],
+      "settings": {
+        "title": "Bruni",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "1652fff4-3900-4c35-8cd2-ec721b44196d",
+    "068980d5-9c97-4498-a9b2-d81d11c57006",
+    "4c2e8f6e-351b-4548-ba22-b181a54884d2",
+    "3caede6e-2d97-4bf3-b488-1b00ce7eb0d0",
+    "7fb532b6-df6e-44bf-88ed-ab3f4e248e95",
+    "73359871-fa25-4c60-9120-83f1e1813f40",
+    "6e8c0cba-e091-48be-a931-d52afc5e5f29",
+    "9f5a4cf4-3aed-4148-a7b2-d1d840579f3b",
+    "multicolumn_collection_PUrP3f",
+    "multicolumn_collection_zanBcG",
+    "61c54e46-232d-4464-a17b-2d5467b64f0f",
+    "0e715283-50e1-48c0-b66f-31ea63a72d12"
+  ]
+}

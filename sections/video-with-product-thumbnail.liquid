@@ -1,0 +1,443 @@
+{{ 'video-section.css' | asset_url | stylesheet_tag }}
+{{ 'section-video-with-product.css' | asset_url | stylesheet_tag }}
+{{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    {% if section.settings.custom_layout_width != blank %}
+      max-width: {{ section.settings.custom_layout_width }}px;
+    {% endif %}
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="video-section video-with-product isolate page-width section-{{ section.id }}-padding">
+    <div class="video-column video-position-{{ section.settings.video_position }}">
+      {% if section.settings.logo != blank %}
+        <div class="logo-center">
+          {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 }}px, (min-width: 750px) calc(100vw - 10rem), 100vw{%- endcapture -%}
+          {%- assign alt = section.settings.logo.alt -%}
+          {{
+            section.settings.logo
+            | image_url: width: 3840
+            | image_tag: loading: 'lazy', sizes: sizes, widths: '375, 750, 1100, 1500, 1780, 2000, 3000, 3840', alt: alt
+          }}
+        </div>
+      {% endif %}
+      
+      {%- if section.settings.cover_image != blank -%}
+        <div class="image-cover">
+          {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 }}px, (min-width: 750px) calc(100vw - 10rem), 100vw{%- endcapture -%}
+          {%- assign alt = 'sections.video.load_video' | t: description: section.settings.description | escape -%}
+          {{
+            section.settings.cover_image
+            | image_url: width: 3840
+            | image_tag:
+              loading: 'lazy',
+              sizes: sizes,
+              widths: '375, 750, 1100, 1500, 1780, 2000, 3000, 3840',
+              alt: alt
+          }}
+        </div>
+      {%- endif -%}
+      {% if section.settings.video_mp4 != blank %}
+        <video width="100%" height="100%" controls playsinline loop class="pause-video">
+          <source src="{{ section.settings.video_mp4.sources[1].url }}" type="video/mp4">
+        </video>
+      {% else %}
+        <noscript>
+          <div
+            class="video-section__media"
+            {% if section.settings.cover_image != blank %}
+              style="padding-bottom: {{ 1 | divided_by: section.settings.cover_image.aspect_ratio | times: 100 }}%;"
+            {% endif %}
+          >
+            <a
+              href="{{ section.settings.video_url }}"
+              class="video-section__poster media media--transparent media--landscape{% if section.settings.cover_image == blank %} video-section__placeholder{% endif %}"
+            >
+              {%- if section.settings.cover_image != blank -%}
+                {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 }}px, (min-width: 750px) calc(100vw - 10rem), 100vw{%- endcapture -%}
+                {%- assign alt = 'sections.video.load_video' | t: description: section.settings.description | escape -%}
+                {{
+                  section.settings.cover_image
+                  | image_url: width: 3840
+                  | image_tag:
+                    loading: 'lazy',
+                    sizes: sizes,
+                    widths: '375, 750, 1100, 1500, 1780, 2000, 3000, 3840',
+                    alt: alt
+                }}
+              {%- else -%}
+                {{ 'collection-2' | placeholder_svg_tag: 'placeholder-svg placeholder' }}
+              {%- endif -%}
+            </a>
+          </div>
+        </noscript>
+        <deferred-media
+          class="video-section__media deferred-media no-js-hidden gradient global-media-settings"
+          data-media-id="{{ section.settings.video_url.id }}"
+          {% if section.settings.cover_image != blank %}
+            style="padding-bottom: {{ 1 | divided_by: section.settings.cover_image.aspect_ratio | times: 100 }}%;"
+          {% endif %}
+        >
+          <button
+            id="Deferred-Poster-Modal-{{ section.settings.video_url.id }}"
+            class="video-section__poster media deferred-media__poster media--landscape"
+            type="button"
+            aria-label="{{ 'sections.video.load_video' | t: description: section.settings.description | escape }}"
+          >
+            {%- if section.settings.cover_image != blank -%}
+              {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 }}px, (min-width: 750px) calc(100vw - 10rem), 100vw{%- endcapture -%}
+              {%- assign alt = 'sections.video.load_video' | t: description: section.settings.description | escape -%}
+              {{
+                section.settings.cover_image
+                | image_url: width: 3840
+                | image_tag:
+                  loading: 'lazy',
+                  sizes: sizes,
+                  widths: '375, 750, 1100, 1500, 1780, 2000, 3000, 3840',
+                  alt: alt
+              }}
+            {%- else -%}
+              {{ 'collection-2' | placeholder_svg_tag: 'placeholder-svg placeholder' }}
+            {%- endif -%}
+            <span class="deferred-media__poster-button motion-reduce">
+              {%- render 'icon-play' -%}
+            </span>
+          </button>
+          <template>
+            {%- if section.settings.video_url.type == 'youtube' -%}
+              <iframe
+                src="https://www.youtube.com/embed/{{ section.settings.video_url.id }}?enablejsapi=1"
+                class="js-youtube"
+                allow="autoplay; encrypted-media"
+                allowfullscreen
+                title="{{ section.settings.description | escape }}"
+              ></iframe>
+            {%- else -%}
+              <iframe
+                src="https://player.vimeo.com/video/{{ section.settings.video_url.id }}"
+                class="js-vimeo"
+                allow="autoplay; encrypted-media"
+                allowfullscreen
+                title="{{ section.settings.description | escape }}"
+              ></iframe>
+            {%- endif -%}
+          </template>
+        </deferred-media>
+      {% endif %}
+    </div>
+    <div>
+      {%- if section.settings.heading != blank -%}
+        <div class="title-wrapper title-wrapper--no-top-margin">
+          <h2 class="title {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
+        </div>
+      {%- endif -%}
+      {%- if section.settings.section_description != blank -%}
+        <div class="section-description">
+          {{ section.settings.section_description }}
+        </div>
+      {%- endif -%}
+
+      {% case template.name %}
+        {% when 'product' %}
+          {% assign product_list = product.metafields.custom[section.settings.metafield_product_list].value %}
+          {% assign product_list_2 = product.metafields.custom[section.settings.metafield_product_list_2].value %}
+        {% when 'collection' %}
+          {% assign product_list = collection.metafields.custom[section.settings.metafield_collection_list].value %}
+          {% assign product_list_2 = collection.metafields.custom[section.settings.metafield_product_list_2].value %}
+        {% when 'blog' %}
+          {% assign product_list = blog.metafields.custom[section.settings.metafield_collection_list].value %}
+          {% assign product_list_2 = blog.metafields.custom[section.settings.metafield_product_list_2].value %}
+        {% when 'article' %}
+          {% assign product_list = article.metafields.custom[section.settings.metafield_collection_list].value %}
+          {% assign product_list_2 = article.metafields.custom[section.settings.metafield_product_list_2].value %}
+        {% when 'page' %}
+          {% assign product_list = page.metafields.custom[section.settings.metafield_product_list].value %}
+          {% assign product_list_2 = page.metafields.custom[section.settings.metafield_product_list_2].value %}
+      {% endcase %}
+
+      {% if section.settings.metafield_product_list == blank %}
+        {% assign product_list = section.settings.product_list %}
+      {% endif %}
+      {% if section.settings.metafield_product_list_2 == blank %}
+        {% assign product_list_2 = section.settings.product_list_2 %}
+      {% endif %}
+
+      {%- if product_list != blank -%}
+        <div class="video-product__list-wrapper">
+          {% if section.settings.product_list_heading != blank %}
+            <h4 class="video-product__list-heading">{{ section.settings.product_list_heading }}</h4>
+          {% endif %}
+          <div class="video-product__list">
+            {% for product_item in product_list %}
+              <a href="{{ product_item.url }}" class="video-product__list--item">
+                <div class="video-product__list--item-image">
+                  {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px, (min-width: 750px) calc((100vw - 130px) / 2), calc((100vw - 50px) / 2){%- endcapture -%}
+                  {%- assign height = 200 | divided_by: product_item.featured_image.aspect_ratio | round -%}
+                  {{
+                    product_item.featured_image
+                    | image_url: width: 200
+                    | image_tag: loading: 'lazy', height: height, sizes: sizes, widths: '200, 375, 550, 750, 1100'
+                  }}
+                  {% unless product_item.available %}
+                    <span class="video-product__list--item-label badge badge--{{ settings.sold_out_badge_color_scheme }}">
+                      {{- 'products.product.sold_out' | t -}}
+                    </span>
+                  {% endunless %}
+                </div>
+
+                <span class="video-product__list--item-title">{{ product_item.title }}</span>
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.section_description_2 != blank -%}
+        <div class="section-description">
+          {{ section.settings.section_description_2 }}
+        </div>
+      {%- endif -%}
+
+      {%- if product_list_2 != blank -%}
+        <div class="video-product__list-wrapper">
+          {% if section.settings.product_list_heading_2 != blank %}
+            <h4 class="video-product__list-heading">{{ section.settings.product_list_heading_2 }}</h4>
+          {% endif %}
+          <div class="video-product__list">
+            {% for product_item_2 in product_list_2 %}
+              <a href="{{ product_item_2.url }}" class="video-product__list--item">
+                <div class="video-product__list--item-image">
+                  {%- capture sizes -%}(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px, (min-width: 750px) calc((100vw - 130px) / 2), calc((100vw - 50px) / 2){%- endcapture -%}
+                  {%- assign height = 200 | divided_by: product_item_2.featured_image.aspect_ratio | round -%}
+                  {{
+                    product_item_2.featured_image
+                    | image_url: width: 200
+                    | image_tag: loading: 'lazy', height: height, sizes: sizes, widths: '200, 375, 550, 750, 1100'
+                  }}
+                  {% unless product_item_2.available %}
+                    <span class="video-product__list--item-label badge badge--{{ settings.sold_out_badge_color_scheme }}">
+                      {{- 'products.product.sold_out' | t -}}
+                    </span>
+                  {% endunless %}
+                </div>
+
+                <span class="video-product__list--item-title">{{ product_item_2.title }}</span>
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Video with products",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "custom_layout_width",
+      "default": "1200",
+      "info": "Unit: px",
+      "label": "Custom layout width"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "default": "Essential Lip Compact How to",
+      "label": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "section_description",
+      "label": "Description",
+      "default": "A revolutionary, smooth-whipped long wearing lip color with a comfortable matte feel. The highly pigmented Colour Plush Soft Matte formula is uniquely lightweight and delivers a cream to powder finish. Layer over the cushiony Prime Baume for an everlasting lip. A refillable dual product that preps and finishes in one chic compact."
+    },
+    {
+      "type": "text",
+      "id": "product_list_heading",
+      "default": "Get the look",
+      "label": "Product list heading"
+    },
+    {
+      "type": "product_list",
+      "label": "Product list",
+      "id": "product_list"
+    },
+    {
+      "type": "text",
+      "label": "Metafield product",
+      "id": "metafield_product_list",
+      "default": "video_product_variant_1",
+      "info": "Use metafield instead of setting Product list"
+    },
+    {
+      "type": "textarea",
+      "id": "section_description_2",
+      "label": "Description 2"
+    },
+    {
+      "type": "text",
+      "id": "product_list_heading_2",
+      "default": "Get the look",
+      "label": "Product list heading 2"
+    },
+    {
+      "type": "product_list",
+      "label": "Product list 2",
+      "id": "product_list_2"
+    },
+    {
+      "type": "text",
+      "label": "Metafield product 2",
+      "id": "metafield_product_list_2",
+      "default": "video_product_variant_2",
+      "info": "Use metafield instead of setting Product list 2"
+    },
+    {
+      "type": "header",
+      "content": "Video settings"
+    },
+    {
+      "type": "select",
+      "id": "video_position",
+      "label": "Video position",
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "t:sections.all.heading_size.options__1.label"
+        },
+        {
+          "value": "h1",
+          "label": "t:sections.all.heading_size.options__2.label"
+        },
+        {
+          "value": "h0",
+          "label": "t:sections.all.heading_size.options__3.label"
+        }
+      ],
+      "default": "h1",
+      "label": "t:sections.all.heading_size.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "cover_image",
+      "label": "t:sections.video.settings.cover_image.label"
+    },
+    {
+      "type": "video_url",
+      "id": "video_url",
+      "accept": ["youtube", "vimeo"],
+      "default": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+      "label": "t:sections.video.settings.video_url.label",
+      "placeholder": "t:sections.video.settings.video_url.placeholder",
+      "info": "t:sections.video.settings.video_url.info"
+    },
+    {
+      "type": "video",
+      "label": "Video MP4",
+      "id": "video_mp4",
+      "info": "Upload video"
+    },
+    {
+      "type": "image_picker",
+      "label": "Logo in center video",
+      "id": "logo"
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "t:sections.video.settings.description.label",
+      "info": "t:sections.video.settings.description.info"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "options": [
+        {
+          "value": "accent-1",
+          "label": "t:sections.all.colors.accent_1.label"
+        },
+        {
+          "value": "accent-2",
+          "label": "t:sections.all.colors.accent_2.label"
+        },
+        {
+          "value": "background-1",
+          "label": "t:sections.all.colors.background_1.label"
+        },
+        {
+          "value": "background-2",
+          "label": "t:sections.all.colors.background_2.label"
+        },
+        {
+          "value": "inverse",
+          "label": "t:sections.all.colors.inverse.label"
+        }
+      ],
+      "default": "background-1",
+      "label": "t:sections.all.colors.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video with products"
+    }
+  ]
+}
+{% endschema %}

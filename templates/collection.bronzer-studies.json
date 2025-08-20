@@ -1,0 +1,289 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1652fff4-3900-4c35-8cd2-ec721b44196d": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_1c_Bois_Study.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550033576"
+          }
+        },
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_1b_Bois_Swatch.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550033576"
+          }
+        },
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-2": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        }
+      },
+      "block_order": [
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0",
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-1",
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b",
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-2"
+      ],
+      "settings": {
+        "title": "Bois",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "4c2e8f6e-351b-4548-ba22-b181a54884d2": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "aa451fda-2568-4012-94b6-99f11d445542": {
+          "type": "space",
+          "settings": {}
+        },
+        "cd1ca443-9c62-4944-9e28-ea014d11f6b7": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_2c_Lumen_Study.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550066344"
+          }
+        },
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_2b_Lumen_Swatch.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550066344"
+          }
+        }
+      },
+      "block_order": [
+        "aa451fda-2568-4012-94b6-99f11d445542",
+        "cd1ca443-9c62-4944-9e28-ea014d11f6b7",
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-0",
+        "template--16152528781480__4c2e8f6e-351b-4548-ba22-b181a54884d2-167823943289e50d97-2"
+      ],
+      "settings": {
+        "title": "Lumen",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "068980d5-9c97-4498-a9b2-d81d11c57006": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-2": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_3c_Roma_Study.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550099112"
+          }
+        },
+        "aacb15a2-f8d5-41ef-bfbc-a8cce230f84a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-05-29_at_10.35.12_PM.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550099112"
+          }
+        },
+        "9dac103e-f217-4644-a149-3cc8889c6ef4": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-2",
+        "template--16135863730344__068980d5-9c97-4498-a9b2-d81d11c57006-167566279398b7e03a-1",
+        "aacb15a2-f8d5-41ef-bfbc-a8cce230f84a",
+        "9dac103e-f217-4644-a149-3cc8889c6ef4"
+      ],
+      "settings": {
+        "title": "Roma",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "3caede6e-2d97-4bf3-b488-1b00ce7eb0d0": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_4c_Ombra_Study.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550131880"
+          }
+        },
+        "e0c7e8dc-9aa5-4cc9-84c4-dfb1ce9fc851": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_1_4b_Ombra_Swatch.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550131880"
+          }
+        },
+        "column_bpHmy6": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-lip-compact?variant=42872599969960"
+          }
+        },
+        "a3dcc03f-056e-4968-86f5-6bb9681e99cb": {
+          "type": "space",
+          "settings": {}
+        },
+        "e3c306e3-5f1e-424c-b4c9-feb6fcaed79e": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--16152528781480__3caede6e-2d97-4bf3-b488-1b00ce7eb0d0-167847012320baf073-0",
+        "e0c7e8dc-9aa5-4cc9-84c4-dfb1ce9fc851",
+        "column_bpHmy6",
+        "a3dcc03f-056e-4968-86f5-6bb9681e99cb",
+        "e3c306e3-5f1e-424c-b4c9-feb6fcaed79e"
+      ],
+      "settings": {
+        "title": "Ombra",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "1652fff4-3900-4c35-8cd2-ec721b44196d",
+    "4c2e8f6e-351b-4548-ba22-b181a54884d2",
+    "068980d5-9c97-4498-a9b2-d81d11c57006",
+    "3caede6e-2d97-4bf3-b488-1b00ce7eb0d0"
+  ]
+}

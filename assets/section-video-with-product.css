@@ -1,0 +1,107 @@
+.video-with-product {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 30px;
+}
+.video-with-product > div {
+  max-width: 100%;
+  width: 100%;
+  order: 1;
+}
+.video-with-product .video-column {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.video-with-product .video-column .image-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.video-with-product .video-column .image-cover img {
+  width: 100%;
+  height: auto;
+}
+.video-with-product .video-column video {
+  display: block;
+  transition: all 0.5s;
+}
+.video-with-product .video-column video.pause-video {
+  opacity: 0;
+  visibility: hidden;
+}
+.video-with-product .video-column .logo-center {
+  width: 60%;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  pointer-events: none;
+}
+.video-with-product h2 {
+  font-size: 18px;
+}
+.video-with-product .video-product__list-wrapper {
+  padding-top: 60px;
+}
+.video-with-product .video-product__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.video-with-product .video-product__list-wrapper + .section-description {
+  padding-top: 60px;
+}
+@media(min-width: 768px) {
+  .video-with-product .video-position-right {
+    order: 2;
+  }
+  .video-with-product {
+    row-gap: 90px;
+    column-gap: 60px;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .video-with-product > div {
+    max-width: 55%;
+  }
+  .video-with-product .video-column {
+    max-width: 35%;
+  }
+  .video-with-product .video-product__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.video-with-product .video-product__list-heading {
+  margin-bottom: 30px;
+}
+.video-with-product .video-product__list--item {
+  display: block;
+  width: 100%;
+}
+.video-with-product .video-product__list--item-image {
+  position: relative;
+}
+.video-with-product .video-product__list--item img, .video-with-product .logo-center img  {
+  height: auto;
+  width: 100%;
+  display: block;
+}
+.video-with-product .video-product__list--item .video-product__list--item-title {
+  color: #000;
+  font-size: 14px;
+  line-height: 1.1;
+  margin-top: 10px;
+  display: block;
+}
+.video-with-product .video-product__list--item .video-product__list--item-label {
+  color: #fff;
+  background: #000;
+  border-color: #000;
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}

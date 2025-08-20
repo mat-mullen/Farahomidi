@@ -1,0 +1,414 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "b93c46a3-eba6-40b1-9e60-511833a88e02": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "heading_size": "hxl"
+          }
+        },
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/><br/><br/><br/>Slow Beauty at FH<br/><br/></p><p>Enduring and design driven products from formulation to packaging made with thoughtfully sourced and timeless materials. Fara Homidi's approach to makeup prioritizes quality and elevated design over quantity, while respecting the environment. Fara Homidi is high performance cosmetics carefully formulated with skin forward ingredients.</p><p></p><p>-</p><p>Fewer, better products.</p>",
+            "text_p": "",
+            "page": ""
+          }
+        },
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-0",
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-1",
+        "template--16152529273000__b93c46a3-eba6-40b1-9e60-511833a88e02-16779465039a02c8cc-2"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "da40966d-9a13-4b2a-9c99-d09075a313d9": {
+      "type": "slow-beauty",
+      "blocks": {
+        "template--16135955677352__da40966d-9a13-4b2a-9c99-d09075a313d9-1675675135f1805479-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_81740007_v3_RGB_618eff70-a006-4249-883f-a370c45a455f.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16135955677352__da40966d-9a13-4b2a-9c99-d09075a313d9-1675675135f1805479-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_81770001_v3_RGB_f5ba348a-0d2d-4596-856b-d86bbf944946.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16135955677352__da40966d-9a13-4b2a-9c99-d09075a313d9-1675675135f1805479-0",
+        "template--16135955677352__da40966d-9a13-4b2a-9c99-d09075a313d9-1675675135f1805479-1"
+      ],
+      "settings": {
+        "custom_class": "two_sct-img-main",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "8a2d0be0-493a-4579-b314-9243724fb1cf": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "<p>Talk about your brand</p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FH Commitment to Clean<br/><br/>All Fara Homidi products are always cruelty-free and vegan. “Clean” doesn’t have a regulated definition, however at Fara Homidi, clean means products that favor natural ingredients while incorporating synthetics that are deemed safe. The highly vetted formulas have been custom created with Fara and best-in-class labs to provide the highest quality of efficacy. Each ingredient has been researched extensively and all formulas follow her strict standard that far exceeds the EU list of 1600 banned ingredients.<br/><br/>All formulations are free of: <br/><br/>• Parabens <br/>• PEG’s <br/>• Mineral Oil <br/>• Phthalates <br/>• BHA + BHT<br/>• Sulfates<br/>• Cyclic Silicones<br/>• Formaldehyde <br/>• Squalene <br/>• Talc</p><p><br/></p><p>For the extended \"formulated without\" list, click below</p><p></p>",
+            "text_p": "FH Clean Plus.",
+            "page": "fh-formulated-without-list"
+          }
+        },
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-0",
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-1",
+        "template--16152529273000__8a2d0be0-493a-4579-b314-9243724fb1cf-16781369587572b54e-2"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "430a5961-21cb-43d0-bd29-c892a4403cf4": {
+      "type": "slow-beauty",
+      "blocks": {
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2022-11-03_at_10.42.25_x1000_9e3f8cf2-8fd6-429c-a180-92a24320d209.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2022-11-03_at_10.42.32_x1000_6f327a2d-d38e-47d5-a8fd-d2543c7e8e5f.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/81930003_x1000_67e6a6bb-29fd-42f3-b9eb-de7f3967d7c7.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-0",
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-1",
+        "template--16135955677352__430a5961-21cb-43d0-bd29-c892a4403cf4-1675675135f1805479-2"
+      ],
+      "settings": {
+        "custom_class": "three_sct-image-sct",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "b3f6a50e-0cf0-4673-8d70-7e7e669caffc": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "<p>Talk about your brand</p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FH Commitment to Environmental Responsibility <br/><br/>Fara Homidi is dedicated to creating enduring and design driven products from formulation to packaging. The collection is comprised of edited essentials designed to reduce any unnecessary waste through circular packaging and refills, minimizing plastic use wherever possible - using bioplastic, and/or finding plastic alternatives. With a deep commitment to being environmentally and ethically conscious, the brand is committed to steadily improving alongside newly available technology.<br/><br/>Fara custom designed the Essential Compact to be refillable at its inception, combining recyclable metal with bioplastic made from 42% responsibly-sourced tree material. The Essential Refill is made from the same bioplastic to fuse consumerism with environmentalism. The Smudge & Contour Lip Pencils are crafted from FSC certified wood with a recyclable aluminum cap and include a metal sharpener. Likewise, the Lip Brush is made of an FSC certified wood. <br/><br/>All unit boxes and mailer boxes are made with 100% FSC certified paper, while box inserts are made with recycled fibers that are fully recyclable.</p>",
+            "text_p": "",
+            "page": ""
+          }
+        },
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-0",
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-1",
+        "template--16152529273000__b3f6a50e-0cf0-4673-8d70-7e7e669caffc-16781369587572b54e-2"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "cc59f1fa-1c4e-4629-86a5-21aba414060e": {
+      "type": "slow-beauty",
+      "blocks": {
+        "template--16135955677352__cc59f1fa-1c4e-4629-86a5-21aba414060e-1675675135f1805479-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/FH_compact_1.gif",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16135955677352__cc59f1fa-1c4e-4629-86a5-21aba414060e-1675675135f1805479-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_81770007_v2_LR.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16135955677352__cc59f1fa-1c4e-4629-86a5-21aba414060e-1675675135f1805479-1",
+        "template--16135955677352__cc59f1fa-1c4e-4629-86a5-21aba414060e-1675675135f1805479-2"
+      ],
+      "settings": {
+        "custom_class": "last_prdt-image",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "27b873ca-7d7b-4427-8deb-1a13b96b22df": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The FH Commitment to Giving Back<br/><br/>Fara Homidi has partnered with 1% for the Planet to donate 1% of revenue to the <a href=\"https://centralasiainstitute.org/\" target=\"_blank\" title=\"https://centralasiainstitute.org/\"><span style=\"text-decoration:underline\"><strong>Central Asia Institute (CAI</strong></span><span style=\"text-decoration:underline\">)</span></a><span style=\"text-decoration:underline\">,</span><strong> </strong>to fund and develop education in countries such as Afghanistan, Pakistan and Tajikistan, with a particular focus on girls and young women in Afghanistan during this time of exceptional need. For nearly 25 years, CAI has been supporting education in some of the most remote, impoverished, and vulnerable pockets on Earth.<br/><br/>This is a very personal mission for Fara, having experienced similar challenges when her family fled Afghanistan. While it is the people of Central Asia who lift themselves up, like her parents did a generation ago, Fara knows firsthand that organizations on the ground like CAI can bridge the gap between success and failure - that care half a world away can make all the difference.<br/><a href=\"https://onepercentfortheplanet.org\" title=\"https://onepercentfortheplanet.org\"><br/></a>Learn more about <a href=\"https://onepercentfortheplanet.org\" target=\"_blank\" title=\"https://onepercentfortheplanet.org\"><span style=\"text-decoration:underline\"><strong>1% for the Planet.</strong></span></a></p>",
+            "text_p": "",
+            "page": ""
+          }
+        },
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-0",
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-1",
+        "template--16135955677352__27b873ca-7d7b-4427-8deb-1a13b96b22df-1677165958d2e08b61-2"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "511a4be2-4030-4a7c-a1d8-b74872ce4920": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "heading_size": "h0"
+          }
+        },
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The FH Commitment to Recycling</p><p>Fara Homidi has partnered with Pact Collective to provide end-of-life solutions for its products. Customers can drop off used empties at any of Pact’s over <a href=\"https://www.pactcollective.org/locations\" title=\"https://www.pactcollective.org/locations\"><span style=\"text-decoration:underline\"><strong>2,800+ bins across the US and Canada</strong></span></a> or use Pact’s mail-back program. Pact is a collective of beauty and wellness industry stakeholders that is taking responsibility for the impacts of cosmetic packaging.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Recycle Now",
+            "button_link": "https://pact-collective.myshopify.com/products/farahomidi-mailback"
+          }
+        }
+      },
+      "block_order": [
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-0",
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-1",
+        "template--16135955677352__511a4be2-4030-4a7c-a1d8-b74872ce4920-16760484359eda7556-2"
+      ],
+      "settings": {
+        "custom_id": "recycles",
+        "image": "shopify://shop_images/NEW_ZGhertner_FARA_HOMIDI_59670009_v3_RGB.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 84,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "b93c46a3-eba6-40b1-9e60-511833a88e02",
+    "da40966d-9a13-4b2a-9c99-d09075a313d9",
+    "8a2d0be0-493a-4579-b314-9243724fb1cf",
+    "430a5961-21cb-43d0-bd29-c892a4403cf4",
+    "b3f6a50e-0cf0-4673-8d70-7e7e669caffc",
+    "cc59f1fa-1c4e-4629-86a5-21aba414060e",
+    "27b873ca-7d7b-4427-8deb-1a13b96b22df",
+    "511a4be2-4030-4a7c-a1d8-b74872ce4920",
+    "main"
+  ]
+}

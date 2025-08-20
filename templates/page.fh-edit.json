@@ -1,0 +1,518 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "19f73a66-3e02-4478-8b0b-69b1c2c450bd": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Mar_03_2023_9_08_01_PM.jpg",
+            "link": ""
+          }
+        },
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Mar_03_2023_9_06_43_PM.jpg",
+            "link": ""
+          }
+        },
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Mar_03_2023_9_10_47_PM.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-1",
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-0",
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-2"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "padding_top": 100,
+        "padding_bottom": 40
+      }
+    },
+    "2bbf741c-28e6-4013-842c-e13c6b1dbb34": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-0",
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-1",
+        "template--16181438546088__2bbf741c-28e6-4013-842c-e13c6b1dbb34-1680301298ac862f1b-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_08_16_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "4e3aea7e-1ebb-4052-a2b3-a607b944ec03": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-0",
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-1",
+        "template--16181438546088__4e3aea7e-1ebb-4052-a2b3-a607b944ec03-1680301298ac862f1b-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Group_13_3.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "3beb9b7c-556a-4d51-a37a-be4922793d87": {
+      "type": "multicolumn",
+      "disabled": true,
+      "blocks": {
+        "template--16162668576936__3beb9b7c-556a-4d51-a37a-be4922793d87-16788129389b7a1730-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Mar_11_2023_5_08_16_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "1c5c6a5f-a9d7-4844-8e46-63d89df3ddfa": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p><br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--16162668576936__3beb9b7c-556a-4d51-a37a-be4922793d87-16788129389b7a1730-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_13_3.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__3beb9b7c-556a-4d51-a37a-be4922793d87-16788129389b7a1730-0",
+        "1c5c6a5f-a9d7-4844-8e46-63d89df3ddfa",
+        "template--16162668576936__3beb9b7c-556a-4d51-a37a-be4922793d87-16788129389b7a1730-1"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
+    },
+    "1f18aef9-0998-499b-9f93-da0c1184ba98": {
+      "type": "image-with-text",
+      "disabled": true,
+      "blocks": {
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h0"
+          }
+        },
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The debut of Fara Homidi beauty on the Coperni FW23 runway. This season was all about the fable, the Wolf and the Lamb. The beauty look was inspired by beauty seen in fables and fairytales, but with a nighttime feel. Working closely with the designers Arnaud Vaillant & Sebastien Meyer as well Helena Tejedor (stylist), together we designed a beauty look that incorporated a stained lip. Instead of using reds (as generally seen in fable imagery) we modernized the lip by vamping it up with a faded brun wash. To achieve this, I used the Essential Lip Compact in shade Nude 2 and the Lip Brush. The technique is a favorite; using the lip brush, I applied a full bodied layer of Nude 2. Afterwards, I removed the lip color gently…leaving behind a perfect lived in stain.</p><p></p><p>XxFara<br/><br/>images ~ Luca Tombolini</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-0",
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-1",
+        "template--16162668576936__1f18aef9-0998-499b-9f93-da0c1184ba98-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_08_16_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "b4d2d842-0512-49dc-b15b-5a30e19aaf1e": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-0",
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-1",
+        "template--16162668576936__b4d2d842-0512-49dc-b15b-5a30e19aaf1e-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_08_38_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "ee14be16-cc32-4dc5-adb9-eaafecec23c7": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-0",
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-1",
+        "template--16162668576936__ee14be16-cc32-4dc5-adb9-eaafecec23c7-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_08_49_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9d08e0dd-71c3-4737-b4a0-9043e7be886a": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-0",
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-1",
+        "template--16162668576936__9d08e0dd-71c3-4737-b4a0-9043e7be886a-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_09_43_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "dfa27c7b-9ce0-4e93-8317-ff849f00f21b": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-0",
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-1",
+        "template--16162668576936__dfa27c7b-9ce0-4e93-8317-ff849f00f21b-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_10_17_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-0",
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-1",
+        "template--16162668576936__df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c-1678683632708c6e12-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_11_2023_5_09_02_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 84,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "19f73a66-3e02-4478-8b0b-69b1c2c450bd",
+    "2bbf741c-28e6-4013-842c-e13c6b1dbb34",
+    "4e3aea7e-1ebb-4052-a2b3-a607b944ec03",
+    "3beb9b7c-556a-4d51-a37a-be4922793d87",
+    "1f18aef9-0998-499b-9f93-da0c1184ba98",
+    "b4d2d842-0512-49dc-b15b-5a30e19aaf1e",
+    "ee14be16-cc32-4dc5-adb9-eaafecec23c7",
+    "9d08e0dd-71c3-4737-b4a0-9043e7be886a",
+    "dfa27c7b-9ce0-4e93-8317-ff849f00f21b",
+    "df3b99ea-ffce-4b29-be2b-6ab4f4cbd89c",
+    "main"
+  ]
+}

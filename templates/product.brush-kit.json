@@ -1,0 +1,394 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "3c1ab240-c5c4-4421-804e-9bb9f68607e4": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"mt4 custom_pro_col\">\n      <p class=\"mb2\">Made in Japan</p>\n      <div class=\"flex justify-between mw6\">\n        <p>Clean</p>\n        <p>Cruelty Free</p>\n        <p>Vegan</p>\n      </div>\n    </div>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Key Ingredients + Benefits",
+            "icon": "none",
+            "content": "<p>{{ product.metafields.custom.key_ingredients_technology | metafield_tag }}</p>",
+            "page2": "",
+            "text": "{{product.selected_or_first_available_variant.metafields.custom.key_ingredients_benefits_popup_label_text.value }}",
+            "page": "{{product.selected_or_first_available_variant.metafields.custom.key_ingredients_benefits_popup_content.value.handle }}"
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Details",
+            "icon": "none",
+            "content": "<p>{{ product.metafields.custom.details | metafield_tag }}</p>",
+            "page2": "",
+            "text": "{{product.selected_or_first_available_variant.metafields.custom.details_popup_heading.value }}",
+            "page": "{{product.selected_or_first_available_variant.metafields.custom.details_popup_content.value.handle }}"
+          }
+        },
+        "6a2695c1-cd1a-41ca-8742-0e8cd366f00e": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Packaging",
+            "icon": "none",
+            "content": "<p>{{ product.metafields.custom.refillable | metafield_tag }}</p>",
+            "page2": "",
+            "text": "{{ product.selected_or_first_available_variant.metafields.custom.packaging_popup_label_text.value }}",
+            "page": "{{ product.selected_or_first_available_variant.metafields.custom.packaging_popup_content.value.handle }}"
+          }
+        },
+        "collapsible-row-3": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Ingredients",
+            "icon": "none",
+            "content": "",
+            "page2": "",
+            "text": "Pop-up link text",
+            "page": ""
+          }
+        },
+        "collapsible-row-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Fara's Note",
+            "icon": "none",
+            "content": "<p>{{ product.metafields.custom.fara_s_note | metafield_tag }}<br/><br/><a href=\"/pages/fh-tutorials\" title=\"FH Tutorials\"><span style=\"text-decoration:underline\">Tutorial</span></a></p>",
+            "page2": "",
+            "text": "{{ product.selected_or_first_available_variant.metafields.custom.fara_s_note_popup_label_text.value }}",
+            "page": "{{ product.selected_or_first_available_variant.metafields.custom.fara_s_note_popup_content.value.handle }}"
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "7563adc3-c6a5-4e77-9bec-1c5846a4f363": {
+          "type": "popup",
+          "disabled": true,
+          "settings": {
+            "text": "Key Ingredients Test",
+            "page": "about"
+          }
+        },
+        "08f558b0-37c7-4187-a082-837a50f27e6a": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Free Shipping on Orders Over $100",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "description",
+        "3c1ab240-c5c4-4421-804e-9bb9f68607e4",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "collapsible-row-0",
+        "collapsible-row-1",
+        "6a2695c1-cd1a-41ca-8742-0e8cd366f00e",
+        "collapsible-row-3",
+        "collapsible-row-2",
+        "share",
+        "7563adc3-c6a5-4e77-9bec-1c5846a4f363",
+        "08f558b0-37c7-4187-a082-837a50f27e6a"
+      ],
+      "settings": {
+        "read_reviews": "Read Reviews",
+        "read_reviews2": "#",
+        "shop_more": "",
+        "shop_more_collection": false,
+        "extra_text22": "",
+        "extra_text": "",
+        "enable_sticky_info": true,
+        "media_position": "left",
+        "gallery_layout": "stacked",
+        "media_size": "large",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "image-with-text": {
+      "type": "image-with-text",
+      "blocks": {
+        "image-with-text-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "image-with-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "image-with-text-0",
+        "image-with-text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_id": "",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-2",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column-0": {
+          "type": "column",
+          "settings": {
+            "title": "Free Shipping",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column-1": {
+          "type": "column",
+          "settings": {
+            "title": "Hassle-Free Exchanges",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column-0",
+        "column-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "custom_cls": "pdp_recomnd-sct",
+        "heading": "Pair with",
+        "heading_size": "h1",
+        "products_to_show": 10,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "3",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9e8270d5-f69e-45bf-aa45-be07e43fd501": {
+      "type": "slideshow",
+      "blocks": {
+        "template--15978097770664__9e8270d5-f69e-45bf-aa45-be07e43fd501-1676047596bb455c3e-0": {
+          "type": "slide",
+          "settings": {
+            "enable_logo": false,
+            "position": "rightbottom",
+            "whiteLogo": false,
+            "heading": "Image slide",
+            "heading_size": "h1",
+            "subheading": "Tell your brand's story through images",
+            "button_label": "Button label",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": true,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "template--15978097770664__9e8270d5-f69e-45bf-aa45-be07e43fd501-1676047596bb455c3e-1": {
+          "type": "slide",
+          "settings": {
+            "enable_logo": false,
+            "position": "rightbottom",
+            "whiteLogo": false,
+            "heading": "Image slide",
+            "heading_size": "h1",
+            "subheading": "Tell your brand's story through images",
+            "button_label": "Button label",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": true,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "template--15978097770664__9e8270d5-f69e-45bf-aa45-be07e43fd501-1676047596bb455c3e-0",
+        "template--15978097770664__9e8270d5-f69e-45bf-aa45-be07e43fd501-1676047596bb455c3e-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "blocks": {
+        "36553c8f-28da-4024-83fc-0236bd42d867": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "widget_type": "reviews_widget"
+          }
+        },
+        "2dfa0c1f-5434-4f9c-a299-5136713711f1": {
+          "type": "shopify://apps/okendo/blocks/media-carousel/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "beab626d-908b-4035-9b23-0566e49b8ecb": {
+          "type": "shopify://apps/okendo/blocks/media-grid/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "1aeb9f43-2494-457e-b662-557b2d1e692c": {
+          "type": "shopify://apps/okendo/blocks/questions-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "394d6d93-f4a1-45ec-adbd-c944e8eee101": {
+          "type": "shopify://apps/okendo/blocks/star-rating/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "36553c8f-28da-4024-83fc-0236bd42d867",
+        "2dfa0c1f-5434-4f9c-a299-5136713711f1",
+        "beab626d-908b-4035-9b23-0566e49b8ecb",
+        "1aeb9f43-2494-457e-b662-557b2d1e692c",
+        "394d6d93-f4a1-45ec-adbd-c944e8eee101"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image-with-text",
+    "multicolumn",
+    "product-recommendations",
+    "9e8270d5-f69e-45bf-aa45-be07e43fd501",
+    "loox-product-reviews-app-section"
+  ]
+}

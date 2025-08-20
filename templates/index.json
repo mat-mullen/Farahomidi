@@ -1,0 +1,601 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1682481179b363270a": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "0f35d428-7459-45d2-99d5-24706efbfe3c": {
+      "type": "homepage-slideshow",
+      "blocks": {
+        "slide_FPnrqj": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/1_1a_night_swim.jpg",
+            "imageMobile": "shopify://shop_images/MOBILE_1_1a_night_swim.jpg",
+            "enable_logo": true,
+            "position": "rightbottom",
+            "logocolor": "white",
+            "enable_logo_mobile": true,
+            "position_mobile": "rightbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "oil on canvas. preorder 8.22",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "Sign Up",
+            "btn_txt_color": "#ffffff",
+            "link": "#signup-popup",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "https://cdn.shopify.com/videos/c/o/v/81df94eca7284a3fa5fe79933320f5d0.mp4",
+            "mobile_video": "https://cdn.shopify.com/videos/c/o/v/9f71f881fe7f4a4ca267ce202b77af42.mp4",
+            "split_full_width": true,
+            "section_split": "60%",
+            "desktop_layout": "medialeft_textright"
+          }
+        },
+        "slide_hynkzz": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Group_46.png",
+            "imageMobile": "shopify://shop_images/1_1b_laying_out.jpg",
+            "enable_logo": true,
+            "position": "leftbottom",
+            "logocolor": "black",
+            "enable_logo_mobile": false,
+            "position_mobile": "leftbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "btn_txt_color": "#ffffff",
+            "link": "shopify://products/essential-bronzer-compact",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "",
+            "mobile_video": "",
+            "split_full_width": true,
+            "section_split": "60%",
+            "desktop_layout": "medialeft_textright"
+          }
+        },
+        "slide_H4rUnz": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Group_47.png",
+            "imageMobile": "shopify://shop_images/MOBILE_1_1c_moonlight_607e5a49-e648-4bfb-acda-04a4c959619e.jpg",
+            "enable_logo": true,
+            "position": "rightbottom",
+            "logocolor": "black",
+            "enable_logo_mobile": true,
+            "position_mobile": "rightbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "btn_txt_color": "#ffffff",
+            "link": "shopify://products/essential-bronzer-compact",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "",
+            "mobile_video": "",
+            "split_full_width": true,
+            "section_split": "60%",
+            "desktop_layout": "medialeft_textright"
+          }
+        },
+        "slide_LdDzQz": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/1_1d_blue_bounce.jpg",
+            "imageMobile": "shopify://shop_images/MOBILE_1_1d_blue_bounce.jpg",
+            "enable_logo": true,
+            "position": "leftbottom",
+            "logocolor": "white",
+            "enable_logo_mobile": false,
+            "position_mobile": "leftbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "btn_txt_color": "#ffffff",
+            "link": "shopify://products/essential-bronzer-compact",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "",
+            "mobile_video": "",
+            "split_full_width": true,
+            "section_split": "60%",
+            "desktop_layout": "medialeft_textright"
+          }
+        },
+        "slide_qVXG7M": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/2025_mothers_day_homepage_banner_asset_C_CROPPED.jpg",
+            "enable_logo": true,
+            "position": "rightbottom",
+            "logocolor": "black",
+            "enable_logo_mobile": true,
+            "position_mobile": "rightbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "btn_txt_color": "#ffffff",
+            "link": "shopify://products/essential-bronzer-compact",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "https://cdn.shopify.com/videos/c/o/v/b87656427bc04de5b2884edefa124d5c.mp4",
+            "mobile_video": "https://cdn.shopify.com/videos/c/o/v/6f627105cb0b48ec8f34edb7105aa40c.mp4",
+            "split_full_width": false,
+            "section_split": "50%",
+            "desktop_layout": "medialeft_textright"
+          }
+        },
+        "slide_zDzBBj": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Group_48_4854d2da-23db-4354-8259-6836aefcf63c.png",
+            "imageMobile": "shopify://shop_images/MOBILE_1_1f_skyline.jpg",
+            "enable_logo": true,
+            "position": "leftbottom",
+            "logocolor": "black",
+            "enable_logo_mobile": true,
+            "position_mobile": "leftbottom",
+            "logocolormobile": "white",
+            "use_text_transparent": false,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "text_color": "#ffffff",
+            "button_label": "",
+            "btn_txt_color": "#ffffff",
+            "link": "shopify://products/essential-bronzer-compact",
+            "button_style_secondary": true,
+            "button_id": "",
+            "box_align": "bottom-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "left",
+            "desktop_video": "",
+            "mobile_video": "",
+            "split_full_width": true,
+            "section_split": "60%",
+            "desktop_layout": "medialeft_textright"
+          }
+        }
+      },
+      "block_order": [
+        "slide_FPnrqj",
+        "slide_hynkzz",
+        "slide_H4rUnz",
+        "slide_LdDzQz",
+        "slide_qVXG7M",
+        "slide_zDzBBj"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 7,
+        "show_text_below": false,
+        "accessibility_info": ""
+      }
+    },
+    "86b7efb3-b578-443d-9135-c1fa36835d49": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "f05e71bc-59e0-4170-90b2-2a73344aaee0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_2_superwoman.jpg",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550099112"
+          }
+        },
+        "fbec196b-0fb8-439c-a071-a8f88a639564": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_3_seashell.gif",
+            "text": "",
+            "image_url": "shopify://products/essential-bronzer-compact"
+          }
+        },
+        "template--15978097803432__86b7efb3-b578-443d-9135-c1fa36835d49-1675665161bfc6ae76-0": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        }
+      },
+      "block_order": [
+        "f05e71bc-59e0-4170-90b2-2a73344aaee0",
+        "fbec196b-0fb8-439c-a071-a8f88a639564",
+        "template--15978097803432__86b7efb3-b578-443d-9135-c1fa36835d49-1675665161bfc6ae76-0"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "homepage_product_grid_PqD7KB": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "featured_collection_6pBBLd": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-bronzer-compact"
+          }
+        },
+        "featured_collection_cnTkJh": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shader-brush"
+          }
+        },
+        "featured_collection_QAtMWR": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-face-compact"
+          }
+        },
+        "featured_collection_Kpk3tC": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "buffer-brush"
+          }
+        },
+        "featured_collection_E9rGVY": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "petit-conceal-brush"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_6pBBLd",
+        "featured_collection_cnTkJh",
+        "featured_collection_QAtMWR",
+        "featured_collection_Kpk3tC",
+        "featured_collection_E9rGVY"
+      ],
+      "settings": {
+        "dhdhd": "custom__5sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 20,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "fc488c09-fb30-4239-bc1b-8b0a33b9025b": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "561db1ab-801b-4d23-8239-947d8565573f": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "smudge-and-contour-lip-pencil"
+          }
+        },
+        "featured_collection_AVTNLe": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-compact"
+          }
+        },
+        "featured_collection_Vx48pg": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lip-brush"
+          }
+        },
+        "featured_collection_YqdGAK": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        },
+        "4d02020e-ed41-486c-91aa-b89114465239": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pochette"
+          }
+        }
+      },
+      "block_order": [
+        "561db1ab-801b-4d23-8239-947d8565573f",
+        "featured_collection_AVTNLe",
+        "featured_collection_Vx48pg",
+        "featured_collection_YqdGAK",
+        "4d02020e-ed41-486c-91aa-b89114465239"
+      ],
+      "settings": {
+        "dhdhd": "custom__5sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "homepage_product_grid_EgAcdj": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "image_QFMXam": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_1_two_compacts_and_shader.jpg",
+            "text": "",
+            "image_url": "shopify://products/shader-brush"
+          }
+        },
+        "image_fz7HFM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_2_red_jacket.jpg",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-bronzer-compact?variant=52612550131880"
+          }
+        },
+        "featured_collection_hnqPzy": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        }
+      },
+      "block_order": [
+        "image_QFMXam",
+        "image_fz7HFM",
+        "featured_collection_hnqPzy"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "homepage_product_grid_wUz9C4": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "image_xqcpGR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Video_Feb_21_2023_4_36_20_AM_UPDATED_240103_2_6ecab2a1-c326-4047-be8e-5d6b04cbe118.gif",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-lip-compact?variant=42872599904424"
+          }
+        },
+        "image_9VxBdL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0042.jpg",
+            "text": "",
+            "image_url": "shopify://products/smudge-and-contour-lip-pencil"
+          }
+        },
+        "featured_collection_HAQ96w": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        }
+      },
+      "block_order": [
+        "image_xqcpGR",
+        "image_9VxBdL",
+        "featured_collection_HAQ96w"
+      ],
+      "disabled": true,
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "homepage_product_grid_pRdTgf": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "image_R9VBJn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_-_red_compact_on_red_bkgd_3.gif",
+            "text": "",
+            "image_url": "shopify://products/essential-face-compact"
+          }
+        },
+        "image_kpdjYP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Feb_09_2024_1_35_57_PM_2.jpg",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-face-compact?variant=46481331650728"
+          }
+        }
+      },
+      "block_order": [
+        "image_R9VBJn",
+        "image_kpdjYP"
+      ],
+      "disabled": true,
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "1676576526bf60f9ab": {
+      "type": "apps",
+      "blocks": {
+        "dfe95c24-74bf-4990-b04e-44a3ce335f91": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": "<style>\n#insta-feed {\n    width: 97.5%;\n} #insta-feed h2 {\n    margin-bottom: 30px;\n    width: 97.5%;\n    text-align: left;\n    padding-left: 4px;\n}</style>"
+          }
+        }
+      },
+      "block_order": [
+        "dfe95c24-74bf-4990-b04e-44a3ce335f91"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "1682481179b363270a",
+    "0f35d428-7459-45d2-99d5-24706efbfe3c",
+    "86b7efb3-b578-443d-9135-c1fa36835d49",
+    "homepage_product_grid_PqD7KB",
+    "fc488c09-fb30-4239-bc1b-8b0a33b9025b",
+    "homepage_product_grid_EgAcdj",
+    "homepage_product_grid_wUz9C4",
+    "homepage_product_grid_pRdTgf",
+    "1676576526bf60f9ab"
+  ]
+}

@@ -1,0 +1,251 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "homepage_product_grid_g89KPq": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "image_yifVkX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_1_two_compacts_and_shader.jpg",
+            "text": "",
+            "image_url": "shopify://products/essential-bronzer-compact"
+          }
+        },
+        "image_dpipar": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_2_red_jacket.jpg",
+            "text": "",
+            "image_url": "shopify://products/essential-bronzer-compact"
+          }
+        }
+      },
+      "block_order": [
+        "image_yifVkX",
+        "image_dpipar"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "355be71a-d6ec-4606-b201-3dc05dea95d1": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-bronzer-compact"
+          }
+        },
+        "featured_collection_ncCkPU": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shader-brush"
+          }
+        },
+        "featured_collection_WKdNig": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-face-compact"
+          }
+        },
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "buffer-brush"
+          }
+        },
+        "ecc960ed-df9a-430a-bd53-f56d9ef1a1eb": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "petit-conceal-brush"
+          }
+        }
+      },
+      "block_order": [
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-0",
+        "featured_collection_ncCkPU",
+        "featured_collection_WKdNig",
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-1",
+        "ecc960ed-df9a-430a-bd53-f56d9ef1a1eb"
+      ],
+      "settings": {
+        "dhdhd": "custom__5sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "homepage_product_grid_krQeJe": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "featured_collection_6xaEUJ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "smudge-and-contour-lip-pencil"
+          }
+        },
+        "featured_collection_UKEaQi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-compact"
+          }
+        },
+        "featured_collection_xf3ffG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lip-brush"
+          }
+        },
+        "featured_collection_TcF4L4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        },
+        "featured_collection_3gh3F3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pochette"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_6xaEUJ",
+        "featured_collection_UKEaQi",
+        "featured_collection_xf3ffG",
+        "featured_collection_TcF4L4",
+        "featured_collection_3gh3F3"
+      ],
+      "settings": {
+        "dhdhd": "custom__5sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "b66f0003-9c59-4bc9-9767-3460d675f610": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "9d6abfdc-ef29-4f90-8c03-b11e365d67a8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Video_Feb_21_2023_4_36_20_AM_UPDATED_240103_1.gif",
+            "text": "",
+            "image_url": "shopify://products/essential-lip-compact"
+          }
+        },
+        "cab4b484-61b6-491c-aa51-a1d53529357d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_59030008_v2_LR.jpg",
+            "text": "",
+            "image_url": "shopify://products/smudge-and-contour-lip-pencil"
+          }
+        }
+      },
+      "block_order": [
+        "9d6abfdc-ef29-4f90-8c03-b11e365d67a8",
+        "cab4b484-61b6-491c-aa51-a1d53529357d"
+      ],
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "spacing_title_image": 64,
+        "spacing_title_image_mobile": 30,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "homepage_product_grid_g89KPq",
+    "355be71a-d6ec-4606-b201-3dc05dea95d1",
+    "homepage_product_grid_krQeJe",
+    "b66f0003-9c59-4bc9-9767-3460d675f610"
+  ]
+}

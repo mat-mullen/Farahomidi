@@ -1,0 +1,160 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "80e7d6df-8574-45cf-a258-1390a22473aa": {
+      "type": "image-banner",
+      "blocks": {
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-1": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-2": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-0",
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-1",
+        "template--16140675612840__80e7d6df-8574-45cf-a258-1390a22473aa-167604842153095800-2"
+      ],
+      "settings": {
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "adapt_height_first_image": false,
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "6636bc7c-c537-4285-96d9-dd32ed004c23": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-0",
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-1",
+        "template--16140675612840__6636bc7c-c537-4285-96d9-dd32ed004c23-16760484359eda7556-2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "aaf07665-ab75-49c5-8050-67385b54e774": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-0",
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-1",
+        "template--16140675612840__aaf07665-ab75-49c5-8050-67385b54e774-16760484359eda7556-2"
+      ],
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "right",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "80e7d6df-8574-45cf-a258-1390a22473aa",
+    "6636bc7c-c537-4285-96d9-dd32ed004c23",
+    "main",
+    "aaf07665-ab75-49c5-8050-67385b54e774"
+  ]
+}

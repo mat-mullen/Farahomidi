@@ -1,0 +1,56 @@
+// transitions cover
+.with-cover-leave,
+.with-cover-enter,
+.with-image-leave,
+.with-image-enter,
+.with-color-leave,
+.with-color-enter {
+  transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -moz-transition: all 1s ease;
+}
+
+.with-cover-leave .transition-logo,
+.with-image-leave .transition-image,
+.with-color-leave .transition-color {
+  opacity: 0;
+}
+
+.with-cover-leave-active .transition-logo,
+.with-image-leave-active .transition-image,
+.with-color-leave-active .transition-color {
+  transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -moz-transition: all 1s ease;
+}
+
+.with-cover-leave-to .transition-logo,
+.with-image-leave-to .transition-image,
+.with-color-leave-to .transition-color {
+  opacity: 1;
+}
+
+.with-cover-enter .transition-logo,
+.with-image-enter .transition-image,
+.with-color-enter .transition-color {
+  opacity: 1;
+}
+
+
+.with-cover-enter-active .transition-logo,
+.with-image-enter-active .transition-image,
+.with-color-enter-active .transition-color {
+  transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -moz-transition: all 1s ease;
+}
+
+.with-cover-enter-to .transition-logo,
+.with-image-enter-to .transition-image,
+.with-color-enter-to .transition-color {
+  opacity: 0;
+}
+
+.transition-color {
+  background: #A3E4F7;
+}

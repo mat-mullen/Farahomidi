@@ -1,0 +1,299 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 100,
+        "padding_bottom": 28
+      }
+    },
+    "video_with_product_thumbnail_eeMgnK": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Essential Bronzer Compact: Toasted Skin Shading",
+        "section_description": "Look like you’ve just come back from your dream holiday in the sun. The Essential\nBronzer Compact comes in four intelligent shades for a year round bronze. The\nrevolutionary Lumi-Matte Soft Suede powder formula performs like a cream with a matte\nfinish and skin-like luminescence. The bespoke Shader Brush seamlessly applies for a sculpted and toasted result.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_11",
+        "section_description_2": "",
+        "product_list_heading_2": "",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/bronzer_tutorial_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/4B_1 BRONZER TUTORIAL_c515de3f-82c5-4f96-a4b9-69a868f186c0.mp4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_RM7yBN": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Petit Conceal Brush: A Fresh Retouch Technique",
+        "section_description": "Fara’s retouching technique with Petit Conceal, a custom designed tool for precision spot concealing to use in addition to the Essential Face Compact and Buffer Brush system. A signature less is more approach- strategically adding coverage while keeping the rest of the skin looking fresh and untouched.\n\nUsing the Petit Conceal Brush, Essential Face Compact and Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_9",
+        "section_description_2": "",
+        "product_list_heading_2": "",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "right",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/PETIT_CONCEAL_INTRO_THUMBNAIL.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/PETIT CONCEAL INTRO_SUBTITLES V2.mp4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_6FT9zX": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Faun and Demi: New Smudge & Contour Lip Pencil Icons ",
+        "section_description": "Introducing two essential additions to the Smudge & Contour Lip Pencil collection, Faun and Demi. Faun, a soft beige with cool undertones, accentuates the natural contours of the lips for a plumped pillowy finish. Demi creates a soft nude-berry pout on deeper complexions and the perfect ombre contour on lighter skin tones.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_10",
+        "section_description_2": "",
+        "product_list_heading_2": "",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/THUMBNAIL_FAUN_DEMI_INTRO_8a583a3f-2333-49f9-89b3-f07f171ba262.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/FAUN & DEMI INTRO 9X16_9c1d98b5-be64-4a21-a374-04c00e1534ac.mov",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_Wwffxq": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Essential Holiday Kit: Signature Holiday Flush",
+        "section_description": "A modern festive makeup look with the limited edition Holiday 1 shade. A lip with the emotion of a red and the ease of the nude and an all over lit from within glow. Follow Fara’s expert techniques to achieve this easy elevated finish.  Using the Essential Holiday Kit with Doux and the Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_0",
+        "section_description_2": "",
+        "product_list_heading_2": "",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "right",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/Screenshot_2025-03-03_at_4.02.58_PM.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/HOliday 1 Application.mp4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_9a6k9Q": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Essential Face Compact: How-To",
+        "section_description": "A completely new way of building coverage with a customizable complexion product. All the skin-finishes in one chic compact. Using Essential Face Compact in Ochre and Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_1",
+        "section_description_2": "",
+        "product_list_heading_2": "",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/1_-_Essential_Face_Compact_How-To_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/1 - essential face compact how-to.mp4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_RpAznT": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Faux Lift: How-To",
+        "section_description": "Quickly achieve an instantly lifted and snatched complexion. Choose one shade lighter than your match to brighten and lift around the eyes and mouth and one shade warmer to bring back natural depth. Complete the look with Shine Baume for an overall lifted finish. An easy way to elevate.\n<br><br>\nUsing the Essential Face Compact in Beurre and Midi and the Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_8",
+        "section_description_2": "",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "right",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/tutorial_-_faux_lift_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/Video Jul 10 2024, 9 35 34 PM.mp4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_xeWcnH": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Wine-Stained Lips: How-To",
+        "section_description": "Everything needed for a pouty and sultry lip. Using Essential Lip Compact in Red 2, Smudge & Contour Lip Pencil in Bruni and Lip Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_2",
+        "section_description_2": "",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/2_-_Wine-Stained_Lips_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/2 - wine stained lips.MOV",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_gBfAWr": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Signature Red: How-To",
+        "section_description": "An iconic party ready, budge-free lip. Using Essential Lip Compact in Red 1, Smudge & Contour Lip Pencil in Premier, Lip Brush and Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_3",
+        "section_description_2": "",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "right",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/3_-_Signature_Red_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/3 - signature red.MOV",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_DfmMn8": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Get Ready with Me",
+        "section_description": "A sexier eye look, paired with an ombré glossy lip and a soft flush on the cheeks. Using Essential Lip Compact in Nude 2, Smudge & Contour Lip Pencil in Riche, Lip Brush and Buffer Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_4",
+        "section_description_2": "",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/4_-_Get_Ready_With_Me_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/4 - grwm.MP4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_JeeVkr": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Studio Sessions: Day-to-Night Special with Georgia Fowler",
+        "section_description": "Two looks with one easy switch of the lip.<br>\n\n<br>Day: Using Essential Lip Compact in Nude 2 on eyes, cheeks and lips and Smudge & Contour Lip Pencil in Riche.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_5",
+        "section_description_2": "Night: Fara uses Essential Lip Compact in Red 1, Smudge & Contour Lip Pencil in Premier and Lip Brush. Georgia uses Essential Lip Compact in Red 2, Smudge & Contour Lip Pencil in Velvet and Lip Brush.",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "video_product_variant_6",
+        "video_position": "right",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/5_-_Studio_Sessions_-_Day-to-Night_Special_with_Georgia_Fowler_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/5 - studio sessions - day-to-night special with georgia fowler.MOV",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "video_with_product_thumbnail_KaT9y9": {
+      "type": "video-with-product-thumbnail",
+      "settings": {
+        "custom_layout_width": "1200",
+        "heading": "Studio Sessions: Red Lip Special with Camilla Deterre",
+        "section_description": "Expert tips for achieving the perfect red lip. Using Essential Lip Compact in Red 1, Smudge & Contour Lip Pencil in Premier and Lip Brush.",
+        "product_list_heading": "Get the look",
+        "product_list": [],
+        "metafield_product_list": "video_product_variant_7",
+        "section_description_2": "",
+        "product_list_heading_2": "Get the look",
+        "product_list_2": [],
+        "metafield_product_list_2": "",
+        "video_position": "left",
+        "heading_size": "h0",
+        "cover_image": "shopify://shop_images/6_-_Studio_Sessions_-_Red_Lip_Special_with_Camilla_Deterre_thumbnail.png",
+        "video_url": "",
+        "video_mp4": "shopify://files/videos/6 - studio sessions - red lip special with camilla deterre.MP4",
+        "description": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "video_with_product_thumbnail_eeMgnK",
+    "video_with_product_thumbnail_RM7yBN",
+    "video_with_product_thumbnail_6FT9zX",
+    "video_with_product_thumbnail_Wwffxq",
+    "video_with_product_thumbnail_9a6k9Q",
+    "video_with_product_thumbnail_RpAznT",
+    "video_with_product_thumbnail_xeWcnH",
+    "video_with_product_thumbnail_gBfAWr",
+    "video_with_product_thumbnail_DfmMn8",
+    "video_with_product_thumbnail_JeeVkr",
+    "video_with_product_thumbnail_KaT9y9"
+  ]
+}

@@ -1,0 +1,231 @@
+{% comment %}
+	Renders a product media gallery. Should be used with 'media-gallery.js'
+	Also see 'product-media-modal'
+
+	Accepts:
+	- product: {Object} Product liquid object
+	- variant_images: {Array} Product images associated with a variant
+	- is_duplicate: {Boolean} Prevents rendering uneeded elements and duplicate ids for subsequent instances
+
+	Usage:
+{% render 'product-media-gallery', is_duplicate: true %}
+{% endcomment %}
+
+{%- liquid
+	if section.settings.hide_variants and variant_images.size == product.media.size
+	assign single_media_visible = true
+	endif
+
+	assign media_count = product.media.size
+	if section.settings.hide_variants and media_count > 1 and variant_images.size > 0
+	assign media_count = media_count | minus: variant_images.size | plus: 1
+	endif
+
+	if media_count == 1 or single_media_visible
+	assign single_media_visible_mobile = true
+	endif
+
+	if media_count == 0 or single_media_visible_mobile or section.settings.mobile_thumbnails == 'show' or section.settings.mobile_thumbnails == 'columns' and media_count < 3
+	assign hide_mobile_slider = true
+	endif
+
+	if section.settings.media_size == 'large'
+	assign media_width = 0.65
+	elsif section.settings.media_size == 'medium'
+	assign media_width = 0.55
+	elsif section.settings.media_size == 'small'
+	assign media_width = 0.45
+	endif
+
+	assign id_append = ''
+	if is_duplicate
+	assign id_append = '-duplicate'
+	endif
+
+	assign filtered_by_alt = false
+
+	for media in product.media
+		assign media_alt = media.alt | handle
+		assign variant_title  = product.selected_or_first_available_variant.title | handle
+
+		if media_alt contains variant_title
+			assign filtered_by_alt = true
+		endif
+	endfor
+
+	assign selected_var = product.selected_or_first_available_variant
+-%}
+
+<media-gallery
+	id="MediaGallery-{{ section.id }}{{ id_append }}"
+	role="region"
+	{% if section.settings.enable_sticky_info %}
+		class="product__column-sticky"
+	{% endif %}
+	{% if filtered_by_alt %}
+		data-filter-gallery
+	{% endif %}
+	aria-label="{{ 'products.product.media.gallery_viewer' | t }}"
+	data-desktop-layout="{{ section.settings.gallery_layout }}"
+>
+	<div id="GalleryStatus-{{ section.id }}" class="visually-hidden" role="status"></div>
+
+	{% capture slides %}
+		{%- if product.selected_or_first_available_variant.featured_media != null -%}
+			{%- assign featured_media = product.selected_or_first_available_variant.featured_media -%}
+			<li
+				id="Slide-{{ section.id }}-{{ featured_media.id }}{{ id_append }}"
+				class="product__media-item grid__item slider__slide swiper-slide {% if single_media_visible %} product__media-item--single{% endif %}{% if featured_media.media_type != 'image' %} product__media-item--full{% endif %}{% if section.settings.hide_variants and variant_images contains featured_media.src %} product__media-item--variant{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
+				data-media-id="{{ section.id }}-{{ featured_media.id }}"
+			>
+				{%- assign media_position = 1 -%}
+				{% render 'product-thumbnail',
+					media: featured_media,
+					media_count: media_count,
+					position: media_position,
+					desktop_layout: section.settings.gallery_layout,
+					mobile_layout: section.settings.mobile_thumbnails,
+					loop: section.settings.enable_video_looping,
+					modal_id: section.id,
+					xr_button: true,
+					media_width: media_width,
+					media_fit: section.settings.media_fit,
+					constrain_to_viewport: section.settings.constrain_to_viewport,
+					lazy_load: false
+					disableZoom: true
+				%}
+			</li>
+		{%- endif -%}
+		{%- for media in product.media -%}
+			{% assign media_alt = media.alt | handle  %}
+			{% assign filtered_media = false %}
+
+			{% if filtered_by_alt %}
+				{% for option in selected_var.options %}
+					{% assign option_handle = option | handle %}
+
+					{% if option_handle == media_alt %}
+						{% assign filtered_media = true %}
+					{% endif %}
+				{% endfor %}
+			{% endif %}
+
+			{%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
+
+				{% if media.alt != 'hide-pdp' and filtered_media or filtered_by_alt == false  %}
+					<li
+						id="Slide-{{ section.id }}-{{ media.id }}{{ id_append }}"
+						class="product__media-item swiper-slide grid__item slider__slide{% if single_media_visible %} product__media-item--single{% endif %}{% if product.selected_or_first_available_variant.featured_media == null and forloop.index == 1 %} is-active{% endif %}{% if media.media_type != 'image' %} product__media-item--full{% endif %}{% if section.settings.hide_variants and variant_images contains media.src %} product__media-item--variant{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
+						data-media-id="{{ section.id }}-{{ media.id }}"
+					>
+						{%- liquid
+							assign media_position = media_position | default: 0 | plus: 1
+							assign lazy_load = false
+							if media_position > 1
+							assign lazy_load = true
+							endif
+						-%}
+						{% render 'product-thumbnail',
+							media: media,
+							media_count: media_count,
+							position: media_position,
+							desktop_layout: section.settings.gallery_layout,
+							mobile_layout: section.settings.mobile_thumbnails,
+							loop: section.settings.enable_video_looping,
+							modal_id: section.id,
+							xr_button: true,
+							media_width: media_width,
+							media_fit: section.settings.media_fit,
+							constrain_to_viewport: section.settings.constrain_to_viewport,
+							lazy_load: lazy_load
+							disableZoom: true
+						%}
+					</li>
+				{% endif %}
+			{%- endunless -%}
+		{%- endfor -%}
+	{% endcapture %}
+	<slider-component id="GalleryViewer-{{ section.id }}{{ id_append }}" class="slider-mobile-gutter small-hide">
+		{%- unless is_duplicate -%}
+			<a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-{{ section.id }}">
+				{{ 'accessibility.skip_to_product_info' | t }}
+			</a>
+		{%- endunless -%}
+		<ul
+			id="Slider-Gallery-{{ section.id }}{{ id_append }}"
+			class="product__media-list contains-media grid grid--peek list-unstyled slider slider--mobile"
+			role="list"
+		>
+			{{ slides }}
+		</ul>
+		{%- unless is_duplicate -%}
+			<div class="slider-buttons no-js-hidden quick-add-hidden{% if hide_mobile_slider %} small-hide{% endif %}">
+				<button
+					type="button"
+					class="slider-button slider-button--prev"
+					name="previous"
+					aria-label="{{ 'general.slider.previous_slide' | t }}"
+				>
+					{% render 'icon-caret' %}
+				</button>
+				<div class="slider-counter caption">
+					<span class="slider-counter--current">1</span>
+					<span aria-hidden="true"> / </span>
+					<span class="visually-hidden">{{ 'general.slider.of' | t }}</span>
+					<span class="slider-counter--total">{{ media_count }}</span>
+				</div>
+				<button
+					type="button"
+					class="slider-button slider-button--next"
+					name="next"
+					aria-label="{{ 'general.slider.next_slide' | t }}"
+				>
+					{% render 'icon-caret' %}
+				</button>
+			</div>
+		{%- endunless -%}
+	</slider-component>
+
+	{%- capture swiper_settings -%}
+		{
+			"loop": true,
+			"slidesPerView": 1,
+			"spaceBetween": 0,
+			"effect": "fade",
+			"autoHeight": true,
+			"fadeEffect": {
+				"crossFade": true
+			},
+            "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+            }
+		}
+	{%- endcapture -%}
+	<swiper-container class="swiper medium-hide large-up-hide" data-settings='{{ swiper_settings }}'>
+			<ul class="swiper-wrapper">
+				{{ slides }}
+			</ul>
+      {% if slides.size > 1 %}
+        <div class="swiper-arrow-wrapper">
+          <div class="swiper-arrow swiper-button-prev"><span>Prev</span></div>
+          <div class="swiper-arrow swiper-button-next"><span>Next</span></div>
+        </div>
+      {% endif %}
+	</swiper-container>
+	{%- if first_3d_model -%}
+		<button
+			class="button button--full-width product__xr-button"
+			type="button"
+			aria-label="{{ 'products.product.xr_button_label' | t }}"
+			data-shopify-xr
+			data-shopify-model3d-id="{{ first_3d_model.id }}"
+			data-shopify-title="{{ product.title | escape }}"
+			data-shopify-xr-hidden
+		>
+			{% render 'icon-3d-model' %}
+			{{ 'products.product.xr_button' | t }}
+		</button>
+	{%- endif -%}
+
+</media-gallery>

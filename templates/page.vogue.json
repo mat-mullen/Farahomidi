@@ -1,0 +1,426 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-0",
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-1",
+        "template--16181438611624__05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e-1680301298ac862f1b-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Apr_13_2023_4_56_59_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "161175a4-ab64-4d32-a915-84e11ac49eba": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-0": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-0",
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-1",
+        "template--16181438611624__161175a4-ab64-4d32-a915-84e11ac49eba-1680301298ac862f1b-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Group_25_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "19f73a66-3e02-4478-8b0b-69b1c2c450bd": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_5_17_59_PM_c12184c0-5665-4079-97a5-d6be9397637c.jpg",
+            "link": ""
+          }
+        },
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Nov_04_2022_12_46_30_PM.jpg",
+            "link": ""
+          }
+        },
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_9_07_57_AM.jpg",
+            "link": ""
+          }
+        },
+        "7f46e264-ac3b-4b22-b942-4707ab67a1eb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_8_53_44_PM_377e48a5-f264-469c-b338-6902d9a93336.jpg",
+            "link": ""
+          }
+        },
+        "cf184573-c296-4ea2-9c84-b5316b39565f": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_11_46_16_AM.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-0",
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-1",
+        "template--16162668576936__19f73a66-3e02-4478-8b0b-69b1c2c450bd-167875903223d8eae3-2",
+        "7f46e264-ac3b-4b22-b942-4707ab67a1eb",
+        "cf184573-c296-4ea2-9c84-b5316b39565f"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 84,
+        "padding_bottom": 28
+      }
+    },
+    "72295ce3-be9b-4644-871d-4cc5816c596f": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Nov_04_2022_11_57_34_AM.jpg",
+            "link": ""
+          }
+        },
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2265.jpg",
+            "link": ""
+          }
+        },
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_18_2023_3_09_26_PM_6045929a-9c50-40ba-98aa-16b91780eeb8.jpg",
+            "link": ""
+          }
+        },
+        "fdacdaa6-f798-42af-a668-3a33c107a5c3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_5_23_59_PM_79e2254e-7c08-434c-a01c-8d0848d1112f.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-0",
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-2",
+        "template--16178117509288__72295ce3-be9b-4644-871d-4cc5816c596f-1679981527638f940a-1",
+        "fdacdaa6-f798-42af-a668-3a33c107a5c3"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "b776223d-a74f-4cb4-a470-27b78eac571d": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16179148587176__b776223d-a74f-4cb4-a470-27b78eac571d-168013688731b0a317-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_11_46_16_AM.jpg",
+            "link": ""
+          }
+        },
+        "d1428fb2-4343-4380-84d1-c53cc7f19993": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_9_47_27_PM_17fcacc5-7aa0-4282-9c8d-0d9e1f88bb54.jpg",
+            "link": ""
+          }
+        },
+        "34bad668-0343-42c2-81af-7301458737f9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_11_00_33_AM.jpg",
+            "link": ""
+          }
+        },
+        "1cf29368-c1c7-4e4c-8849-721f195337cd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Apr_13_2023_4_56_14_PM.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16179148587176__b776223d-a74f-4cb4-a470-27b78eac571d-168013688731b0a317-0",
+        "d1428fb2-4343-4380-84d1-c53cc7f19993",
+        "34bad668-0343-42c2-81af-7301458737f9",
+        "1cf29368-c1c7-4e4c-8849-721f195337cd"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "a80b741a-02d1-4afd-adce-5a42645714c9": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Nov_04_2022_12_39_31_PM.jpg",
+            "link": ""
+          }
+        },
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_21_2023_12_07_18_AM.jpg",
+            "link": ""
+          }
+        },
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_18_2023_3_09_26_PM_6045929a-9c50-40ba-98aa-16b91780eeb8.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-2",
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-0",
+        "template--16193850409128__a80b741a-02d1-4afd-adce-5a42645714c9-1681950237224055f0-1"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "e2897619-1648-406b-a01f-764fa5ae8b39": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Apr_13_2023_4_56_14_PM_1_7bd6edb5-a81c-4c69-bb49-3e48cae8a7b8.jpg",
+            "link": ""
+          }
+        },
+        "983af3bf-b573-4836-873c-e899ba19acae": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_4_28_57_PM_770694aa-3a8d-4245-9628-425c049ded58.jpg",
+            "link": ""
+          }
+        },
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-2": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_9_46_04_PM_b9b48713-42d9-422e-b2ff-364ce2c46a2d.jpg",
+            "link": ""
+          }
+        },
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-1": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_9_47_27_PM_17fcacc5-7aa0-4282-9c8d-0d9e1f88bb54.jpg",
+            "link": ""
+          }
+        },
+        "740da536-0168-4b59-b501-ceb6e7472847": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_8_53_44_PM_377e48a5-f264-469c-b338-6902d9a93336.jpg",
+            "link": ""
+          }
+        },
+        "d6a61aea-9321-4c29-88e3-5ef629732c08": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_5_23_59_PM_79e2254e-7c08-434c-a01c-8d0848d1112f.jpg",
+            "link": ""
+          }
+        },
+        "f2f19154-9539-4377-8822-8a0a3fec7f51": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_5_22_31_PM.jpg",
+            "link": ""
+          }
+        },
+        "0443a965-5617-4497-96b5-97d75d0d6d31": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jan_20_2023_9_47_27_PM_9c847744-0d11-4b82-ba37-0edc09850540.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-0",
+        "983af3bf-b573-4836-873c-e899ba19acae",
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-2",
+        "template--16193850409128__e2897619-1648-406b-a01f-764fa5ae8b39-1681942502c0130afc-1",
+        "740da536-0168-4b59-b501-ceb6e7472847",
+        "d6a61aea-9321-4c29-88e3-5ef629732c08",
+        "f2f19154-9539-4377-8822-8a0a3fec7f51",
+        "0443a965-5617-4497-96b5-97d75d0d6d31"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "05c68e9a-3ad0-4d4f-a6bd-e5590a841f5e",
+    "161175a4-ab64-4d32-a915-84e11ac49eba",
+    "19f73a66-3e02-4478-8b0b-69b1c2c450bd",
+    "main",
+    "72295ce3-be9b-4644-871d-4cc5816c596f",
+    "b776223d-a74f-4cb4-a470-27b78eac571d",
+    "a80b741a-02d1-4afd-adce-5a42645714c9",
+    "e2897619-1648-406b-a01f-764fa5ae8b39"
+  ]
+}

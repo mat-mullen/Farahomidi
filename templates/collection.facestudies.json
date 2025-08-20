@@ -1,0 +1,885 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1652fff4-3900-4c35-8cd2-ec721b44196d": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b": {
+          "type": "space",
+          "settings": {}
+        },
+        "bf070bd8-4a10-4a03-b9f9-bf61a317e79d": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_9C7JFQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_3SILVETTESWATCH_8eb1a01c-6d57-47c9-b9dc-5b1254625677.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332207784"
+          }
+        },
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_5SILVETTEFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332207784"
+          }
+        }
+      },
+      "block_order": [
+        "3ac9ac17-e5fd-45b0-98d4-c4ad7185cd0b",
+        "bf070bd8-4a10-4a03-b9f9-bf61a317e79d",
+        "column_9C7JFQ",
+        "template--16135863730344__1652fff4-3900-4c35-8cd2-ec721b44196d-167566279398b7e03a-0"
+      ],
+      "settings": {
+        "title": "Silvette",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_CQ3MGX": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_W97BmM": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_9zXKzF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_5CREMEFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331683496"
+          }
+        },
+        "column_9zhGTg": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_3CREMESWATCH_49d95c79-0df2-4d00-9a7e-b8a781a6b91a.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331683496"
+          }
+        },
+        "space_X7QU7R": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "space_W97BmM",
+        "column_9zXKzF",
+        "column_9zhGTg",
+        "space_X7QU7R"
+      ],
+      "settings": {
+        "title": "Creme",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_Pk48eU": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_3FzeUw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_3BEURRESWATCH_c17afc2c-524b-45dc-8d85-8c9c788b89d1.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331617960"
+          }
+        },
+        "column_Ymde9E": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_5BEURREFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331617960"
+          }
+        },
+        "space_jNxz4x": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_x6tVYw": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_3FzeUw",
+        "column_Ymde9E",
+        "space_jNxz4x",
+        "space_x6tVYw"
+      ],
+      "settings": {
+        "title": "Beurre",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_McciJK": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_aG4VHc": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_zRppW4": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_Nr63QC": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4_5SABLEFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331978408"
+          }
+        },
+        "column_hYmAMn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4_3SABLESWATCH_866cd88c-533c-4513-b2cc-512f0af468c1.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331978408"
+          }
+        }
+      },
+      "block_order": [
+        "space_aG4VHc",
+        "space_zRppW4",
+        "column_Nr63QC",
+        "column_hYmAMn"
+      ],
+      "settings": {
+        "title": "Sable",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_fwb8D9": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_6qU7F6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5_5OCHREFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331912872"
+          }
+        },
+        "column_eEzjDU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5_3OCHRESWATCH_0faf8bd8-7e71-47c6-b6c6-6124e53f38d8.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331912872"
+          }
+        },
+        "space_ngc9AC": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_AEjpEr": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_6qU7F6",
+        "column_eEzjDU",
+        "space_ngc9AC",
+        "space_AEjpEr"
+      ],
+      "settings": {
+        "title": "Ochre",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_BrXkib": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_HCn4e9": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_jTGRyP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/6_3SUEDESWATCH_8822f8c5-787b-4f8a-8a3d-66b4b5423571.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332338856"
+          }
+        },
+        "column_PAEfhU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/6_5SUEDEFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332338856"
+          }
+        },
+        "space_T7AGjE": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "space_HCn4e9",
+        "column_jTGRyP",
+        "column_PAEfhU",
+        "space_T7AGjE"
+      ],
+      "settings": {
+        "title": "Suede",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_3QrTi9": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_46Dqxj": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_r6apXp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/7_5MIDIFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331814568"
+          }
+        },
+        "column_tcrYUh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/7_3MIDISWATCH_6afe68fb-18a9-4843-a77e-16334dd93bcc.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331814568"
+          }
+        },
+        "space_eLpfCm": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "space_46Dqxj",
+        "column_r6apXp",
+        "column_tcrYUh",
+        "space_eLpfCm"
+      ],
+      "settings": {
+        "title": "Midi",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_8XAjA6": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_qYePqN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8_3IMAANSWATCH_d64c04c9-54f6-4f4e-8acd-c81e77548f4e.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331716264"
+          }
+        },
+        "column_pt97xX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8_5IMAANFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331716264"
+          }
+        },
+        "space_xfxpw3": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_yLzUxK": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_qYePqN",
+        "column_pt97xX",
+        "space_xfxpw3",
+        "space_yLzUxK"
+      ],
+      "settings": {
+        "title": "Imaan",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_nXnGmJ": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_Ne9pqT": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_76njyT": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_cMRd9B": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/9_3LUSTRESWATCH_5d0dafac-452d-4141-b0a2-9a6dece6c93d.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331781800"
+          }
+        },
+        "column_YhdyMr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/9_5LUSTREFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331781800"
+          }
+        }
+      },
+      "block_order": [
+        "space_Ne9pqT",
+        "space_76njyT",
+        "column_cMRd9B",
+        "column_YhdyMr"
+      ],
+      "settings": {
+        "title": "Lustre",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_8jDrzH": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_8ppYtR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/10_5PALOMAFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331945640"
+          }
+        },
+        "column_pLii3N": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/10_3PALOMASWATCH_bd47c0ea-8ab4-43f1-91b2-236fd10b1709.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331945640"
+          }
+        },
+        "space_nA8chz": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_Lac7Y8": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_8ppYtR",
+        "column_pLii3N",
+        "space_nA8chz",
+        "space_Lac7Y8"
+      ],
+      "settings": {
+        "title": "Paloma",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_xJyAe7": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_npnU4E": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_PBawN7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/11_5SAMUIFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332109480"
+          }
+        },
+        "column_eGW9k8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/11_3SAMUISWATCH_12ca1fba-89e9-4bc0-bac1-b3eb4d854a0b.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332109480"
+          }
+        },
+        "space_j9CxrH": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "space_npnU4E",
+        "column_PBawN7",
+        "column_eGW9k8",
+        "space_j9CxrH"
+      ],
+      "settings": {
+        "title": "Samui",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_ifnCBt": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_qhaCiG": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/12_5NOIXFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331880104"
+          }
+        },
+        "column_7yrxkn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/12_3NOIXSWATCH_e7bf7cd7-2809-4390-be5b-eccc4f3dc85b.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331880104"
+          }
+        },
+        "space_HgErkF": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_3FpUde": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_qhaCiG",
+        "column_7yrxkn",
+        "space_HgErkF",
+        "space_3FpUde"
+      ],
+      "settings": {
+        "title": "Noix",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_b3B3Fe": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_gCxPTg": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_PTFz4q": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/13_3BRUNSWATCH_0287fdbc-56c7-4d15-bb2a-f986d194a518.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331650728"
+          }
+        },
+        "column_i8VkHH": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/13_5BRUNFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331650728"
+          }
+        },
+        "space_fMU3P4": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "space_gCxPTg",
+        "column_PTFz4q",
+        "column_i8VkHH",
+        "space_fMU3P4"
+      ],
+      "settings": {
+        "title": "Brun",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_M6hUdK": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "space_8DgCwQ": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_RNPxXf": {
+          "type": "space",
+          "settings": {}
+        },
+        "column_iKHT8y": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/14_5SUPREMEFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332469928"
+          }
+        },
+        "column_BhbQjr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/14_3SUPREMESWATCH_341a2e51-5d37-406e-8b6c-a4f5dcfa3312.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481332469928"
+          }
+        }
+      },
+      "block_order": [
+        "space_8DgCwQ",
+        "space_RNPxXf",
+        "column_iKHT8y",
+        "column_BhbQjr"
+      ],
+      "settings": {
+        "title": "Supreme",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_collection_Kr8FC4": {
+      "type": "multicolumn-collection",
+      "blocks": {
+        "column_RmVkyf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/15_3MINUITSWATCH_450c051d-409a-45cf-ae4a-d3c0f914cf13.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331847336"
+          }
+        },
+        "column_VeU9Kf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/15_5MINUITFACESTUDY_240227.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "https://farahomidi.com/products/essential-face-compact?variant=46481331847336"
+          }
+        },
+        "space_RQRwJG": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_PyMyEG": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_RmVkyf",
+        "column_VeU9Kf",
+        "space_RQRwJG",
+        "space_PyMyEG"
+      ],
+      "settings": {
+        "title": "Minuit",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 84,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "1652fff4-3900-4c35-8cd2-ec721b44196d",
+    "multicolumn_collection_CQ3MGX",
+    "multicolumn_collection_Pk48eU",
+    "multicolumn_collection_McciJK",
+    "multicolumn_collection_fwb8D9",
+    "multicolumn_collection_BrXkib",
+    "multicolumn_collection_3QrTi9",
+    "multicolumn_collection_8XAjA6",
+    "multicolumn_collection_nXnGmJ",
+    "multicolumn_collection_8jDrzH",
+    "multicolumn_collection_xJyAe7",
+    "multicolumn_collection_ifnCBt",
+    "multicolumn_collection_b3B3Fe",
+    "multicolumn_collection_M6hUdK",
+    "multicolumn_collection_Kr8FC4"
+  ]
+}

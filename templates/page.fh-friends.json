@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "a539267b-81b9-412f-91ac-7ecbca60de26": {
+      "type": "gallery-section-homepage",
+      "blocks": {
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_21_2023_2_39_13_PM_2.jpg",
+            "link": ""
+          }
+        },
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_24_2023_6_45_32_PM.png",
+            "link": ""
+          }
+        },
+        "8801a56e-bdb5-46ed-9039-10f0dfedbaad": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_21_2023_2_39_13_PM_2_1.jpg",
+            "link": ""
+          }
+        },
+        "d6ba4557-21c3-405d-9f47-25d4241c1724": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_21_2023_2_39_13_PM_1.jpg",
+            "link": ""
+          }
+        },
+        "7ad214fc-a20f-41b3-9bb0-2d46d510b41f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_21_2023_2_39_13_PM_1_1.jpg",
+            "link": ""
+          }
+        },
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Photo_Jul_21_2023_2_39_13_PM.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-2",
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-0",
+        "8801a56e-bdb5-46ed-9039-10f0dfedbaad",
+        "d6ba4557-21c3-405d-9f47-25d4241c1724",
+        "7ad214fc-a20f-41b3-9bb0-2d46d510b41f",
+        "template--16244142866600__a539267b-81b9-412f-91ac-7ecbca60de26-16892928291ba2cc74-1"
+      ],
+      "settings": {
+        "custom_class": "",
+        "content": "",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "0740ef69-4d8f-49bd-97ae-5d005568b52e": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>FH Friends<br/>A look into our community.<br/><br/>Essentialists - inspired and creative individuals who appreciate the beauty in simplicity and efficacy.<br/><br/>FH Friends loyalty program is open to everyone.</p>",
+            "heading_size": "h0"
+          }
+        },
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Benefits</p><ul><li>15% off your 3rd order</li><li>First access to product launches and promotions</li><li>Exclusive content</li><li>Invitations to live events including pop-ups, brand activations and community gatherings</li></ul><p><br/></p><p>How to Become an FH Friend<br/>Place two orders on <a href=\"http://farahomidi.com/\" target=\"_blank\">farahomidi.com </a>using the same email address. Once your second order is complete your membership is automatically activated and you will receive a confirmation email from us welcoming you to the community.<br/><br/>More to Come…<br/>As our friendship grows, greater benefits will be offered to our most loyal FH Friends including insider invites to exclusive Fara Homidi events. We can’t wait to grow together.</p>",
+            "text_p": "",
+            "page": ""
+          }
+        },
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Sign Up",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-0",
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-1",
+        "template--16244142866600__0740ef69-4d8f-49bd-97ae-5d005568b52e-16890863720c165064-2"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "a539267b-81b9-412f-91ac-7ecbca60de26",
+    "0740ef69-4d8f-49bd-97ae-5d005568b52e"
+  ]
+}

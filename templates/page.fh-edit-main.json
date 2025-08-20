@@ -1,0 +1,208 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "c86c5eb1-2362-4057-9ca7-675fef9405d1": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Summer I-D, 2023",
+            "heading_size": "h1"
+          }
+        },
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Anna Ewers stars in the first Summer I-D 2023 cover story, as she's captured on Greek shores, wearing Fara Homidi beauty, Essential Lip compact in Red 1 and Smudge & Contour Lip Pencil in Premier.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read More",
+            "button_link": "shopify://pages/i-d-magazine"
+          }
+        }
+      },
+      "block_order": [
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-0",
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-1",
+        "template--16231612481704__c86c5eb1-2362-4057-9ca7-675fef9405d1-1687302194b44b705c-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Jun_12_2023_10_22_29_AM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "67ecbc7c-a49c-4b5f-ad6a-3c664b626dac": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "VOGUE, May 2023",
+            "heading_size": "h1"
+          }
+        },
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>An absolute honor and forever grateful to have been a part of this heartfelt celebration of Karl Lagerfeld in anticipation of this years MET ball, which is a tribute to his life’s work.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read More",
+            "button_link": "shopify://pages/vogue"
+          }
+        }
+      },
+      "block_order": [
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-0",
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-1",
+        "template--16186237026472__67ecbc7c-a49c-4b5f-ad6a-3c664b626dac-1682008581ae3dffa2-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Apr_13_2023_4_56_59_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "788367c3-88cc-4d98-9328-a4125f8543ee": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Launch Party",
+            "heading_size": "h0"
+          }
+        },
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>To celebrate the launch of Fara Homidi beauty, we hosted a cocktail party in New York City on March 14th 2023, at Zero Bond.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read More",
+            "button_link": "shopify://pages/launch-party"
+          }
+        }
+      },
+      "block_order": [
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-0",
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-1",
+        "template--16180026474664__788367c3-88cc-4d98-9328-a4125f8543ee-16801370917d6f5c91-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_14_2023_12_00_00_AM_4.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "62c6799b-0cca-4f42-98cc-258d77d1f68f": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Coperni FW23",
+            "heading_size": "h0"
+          }
+        },
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The debut of Fara Homidi beauty on the Coperni FW23 runway. This season was all about the fable, the Wolf and the Lamb.</p>",
+            "text_style": "body"
+          }
+        },
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read More",
+            "button_link": "shopify://pages/copernifw23"
+          }
+        }
+      },
+      "block_order": [
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-0",
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-1",
+        "template--16180026474664__62c6799b-0cca-4f42-98cc-258d77d1f68f-16801370917d6f5c91-2"
+      ],
+      "settings": {
+        "custom_id": "",
+        "image": "shopify://shop_images/Photo_Mar_03_2023_9_08_01_PM.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "c86c5eb1-2362-4057-9ca7-675fef9405d1",
+    "67ecbc7c-a49c-4b5f-ad6a-3c664b626dac",
+    "788367c3-88cc-4d98-9328-a4125f8543ee",
+    "62c6799b-0cca-4f42-98cc-258d77d1f68f"
+  ]
+}

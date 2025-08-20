@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 3,
+        "image_ratio": "portrait",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "enable_filtering": false,
+        "filter_type": "vertical",
+        "enable_sorting": false,
+        "columns_mobile": "1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "da10a0df-b9cc-4044-aaf0-8e19d1170840": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "fb3209b3-9adb-4864-b6ad-60c1291e1c0f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_59120002_v1_RGB_283068a7-c039-4b24-8e77-c01e23db79aa.jpg",
+            "text": "",
+            "image_url": "shopify://products/essential-lip-compact"
+          }
+        },
+        "ccbb4110-c8e0-4ea8-88b9-c9a7b1160b3e": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_58860001_v5_RGB.jpg",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-lip-compact?variant=42872600002728"
+          }
+        }
+      },
+      "block_order": [
+        "fb3209b3-9adb-4864-b6ad-60c1291e1c0f",
+        "ccbb4110-c8e0-4ea8-88b9-c9a7b1160b3e"
+      ],
+      "disabled": true,
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "355be71a-d6ec-4606-b201-3dc05dea95d1": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-compact"
+          }
+        },
+        "ecc960ed-df9a-430a-bd53-f56d9ef1a1eb": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "smudge-and-contour-lip-pencil"
+          }
+        },
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "essential-lip-refill"
+          }
+        },
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lip-brush"
+          }
+        },
+        "e15c3d73-9f91-457e-8eb9-c973d8cd2e3e": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pochette"
+          }
+        }
+      },
+      "block_order": [
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-0",
+        "ecc960ed-df9a-430a-bd53-f56d9ef1a1eb",
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-1",
+        "template--15978097737896__355be71a-d6ec-4606-b201-3dc05dea95d1-1676981693d9b00785-2",
+        "e15c3d73-9f91-457e-8eb9-c973d8cd2e3e"
+      ],
+      "disabled": true,
+      "settings": {
+        "dhdhd": "custom__5sct",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "b66f0003-9c59-4bc9-9767-3460d675f610": {
+      "type": "homepage-product-grid",
+      "blocks": {
+        "9d6abfdc-ef29-4f90-8c03-b11e365d67a8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZGhertner_FARA_HOMIDI_1496-019_v2_3ce49928-4b16-4fb1-8aba-490f281d8fb5.jpg",
+            "text": "",
+            "image_url": "shopify://products/pochette"
+          }
+        },
+        "cab4b484-61b6-491c-aa51-a1d53529357d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1a_mobile_e1652c79-e47b-43df-9700-100ed51d6c26.jpg",
+            "text": "",
+            "image_url": "https://farahomidi.com/products/essential-lip-compact?variant=42872599937192"
+          }
+        }
+      },
+      "block_order": [
+        "9d6abfdc-ef29-4f90-8c03-b11e365d67a8",
+        "cab4b484-61b6-491c-aa51-a1d53529357d"
+      ],
+      "disabled": true,
+      "settings": {
+        "dhdhd": "custom_class_for_space",
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "da10a0df-b9cc-4044-aaf0-8e19d1170840",
+    "355be71a-d6ec-4606-b201-3dc05dea95d1",
+    "b66f0003-9c59-4bc9-9767-3460d675f610"
+  ]
+}
