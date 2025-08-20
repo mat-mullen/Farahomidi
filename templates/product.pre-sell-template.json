@@ -10,7 +10,7 @@
 {
   "sections": {
     "main": {
-      "type": "main-product",
+      "type": "main-product-custom",
       "blocks": {
         "vendor": {
           "type": "text",
@@ -66,6 +66,17 @@
             "page": "{{product.selected_or_first_available_variant.metafields.custom.key_ingredients_benefits_popup_content.value.handle }}"
           }
         },
+        "collapsible_tab_ekC8Kd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Clinical Results",
+            "icon": "none",
+            "content": "<p>{{ product.metafields.custom.clinical_results | metafield_tag }}</p>",
+            "page2": "",
+            "text": "{{ product.selected_or_first_available_variant.metafields.custom.clinical_results.value }}",
+            "page": "{{ product.selected_or_first_available_variant.metafields.custom.clinical_results.value.handle }}"
+          }
+        },
         "collapsible-row-1": {
           "type": "collapsible_tab",
           "settings": {
@@ -86,18 +97,6 @@
             "page2": "",
             "text": "{{ product.selected_or_first_available_variant.metafields.custom.packaging_popup_label_text.value }}",
             "page": "{{ product.selected_or_first_available_variant.metafields.custom.packaging_popup_content.value.handle }}"
-          }
-        },
-        "collapsible-row-3": {
-          "type": "collapsible_tab",
-          "disabled": true,
-          "settings": {
-            "heading": "Ingredients",
-            "icon": "none",
-            "content": "",
-            "page2": "",
-            "text": "Pop-up link text",
-            "page": ""
           }
         },
         "collapsible-row-2": {
@@ -145,9 +144,9 @@
         "quantity_selector",
         "buy_buttons",
         "collapsible-row-0",
+        "collapsible_tab_ekC8Kd",
         "collapsible-row-1",
         "6a2695c1-cd1a-41ca-8742-0e8cd366f00e",
-        "collapsible-row-3",
         "collapsible-row-2",
         "share",
         "7563adc3-c6a5-4e77-9bec-1c5846a4f363",
@@ -156,8 +155,13 @@
       "settings": {
         "read_reviews": "Read Reviews",
         "read_reviews2": "#",
-        "shop_more": "",
-        "shop_more_collection": false,
+        "shop_more": "Tutorial",
+        "shade_finder": "",
+        "shade_finder_content": "",
+        "shade_concierge": "",
+        "shade_concierge_content": "",
+        "popup_heading": "",
+        "popup_text": "",
         "extra_text22": "",
         "extra_text": "",
         "enable_sticky_info": true,
