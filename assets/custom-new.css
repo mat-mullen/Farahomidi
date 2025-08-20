@@ -636,7 +636,7 @@ body.about_us_wrappper {
     padding-left: 2rem !important;
     padding-right: 2rem !important;
 }
-body:not(.gift-suite-2024) .only_for_collection_page .custom_class_for_space {
+body:not(.gift-suite-2024).only_for_collection_page .custom_class_for_space {
     margin-top: 0 !important;
 }
 body:not(.gift-suite-2024) .custom_class_for_space .card__content {
@@ -3453,3 +3453,19 @@ body.bronzer .product-popup-modal__button {
     }
 }
 /* end store locator */
+
+/* pre sell template */
+.pre-order-wrapper {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    column-gap: 20px;
+}
+.pre-order-wrapper .pre-order-message {
+    color: #ff0000;
+    margin-top: 0;
+    margin-bottom: -2px;
+    line-height: 1;
+}
+/* end pre sell template */
