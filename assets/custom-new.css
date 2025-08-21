@@ -1059,6 +1059,9 @@ cart-items h1.title.title--primary {
     padding: 0 !important;
     margin: 0;
     border-radius: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 .product .product-form__input {
     margin-bottom: 8rem !important;

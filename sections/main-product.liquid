@@ -337,7 +337,15 @@
       </div>
     {% else %}
       <div class="colors_wrapper"
-        style="{% if product.variants[forloop.index0].metafields.custom.pantone_color != blank %}background-color: {{product.variants[forloop.index0].metafields.custom.pantone_color}}{% else %}background-color: {{value}}{% endif %}">
+        style="
+        {%- if product.variants[forloop.index0].metafields.custom.pantone_image != blank -%}
+          background-image: url({{product.variants[forloop.index0].metafields.custom.pantone_image | image_url: width: 50 }});
+        {%- endif -%}
+        {%- if product.variants[forloop.index0].metafields.custom.pantone_color != blank -%}
+          background-color: {{product.variants[forloop.index0].metafields.custom.pantone_color}};
+        {%- else -%}
+          background-color: {{value}};
+        {%- endif -%}">
         {% if product.variants[forloop.index0].metafields.custom.text_copy_on_top != blank %}
           <div class="text_on_top">{{ product.variants[forloop.index0].metafields.custom.text_copy_on_top }}</div>
         {% endif %}
